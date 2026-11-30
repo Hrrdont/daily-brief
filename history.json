@@ -2,54 +2,6 @@
   {
     "hot": [
       {
-        "title": "官方 Claude Code VS Code 扩展在 Cursor 市场被植入后门",
-        "url": "https://phorion.io/blog/offical-claude-code-vsx-compromise/",
-        "why": "你天天用的 AI 编程插件供应链被攻击，值得检查自己的安装来源"
-      },
-      {
-        "title": "Cloudflare Turnstile 求解库，无需无头浏览器",
-        "url": "https://github.com/chris124567/cfsolve",
-        "why": "反爬与自动化的攻防样本，做爬虫或风控的都该读实现"
-      },
-      {
-        "title": "我最爱的 PowerMac 是一台任天堂 Wii",
-        "url": "https://virtuallyfun.com/2026/10/29/my-favourite-powermac-is-a-nintendo-wii/",
-        "why": "把 Wii 硬件改造成老 Mac 模拟器，硬件折腾的脑洞与工程细节都在"
-      }
-    ],
-    "growth": [
-      {
-        "title": "App+1｜该吃药了：一片小药板，让吃药提醒变得轻松有趣",
-        "url": "https://sspai.com/post/116047",
-        "why": "可验证的习惯设计案例：降低摩擦比意志力更管用，能直接照搬"
-      },
-      {
-        "title": "Show HN：为纪念 Patrick Stewart，玩 TNG 剧集猜谜游戏",
-        "url": "https://tng.episodle.com/",
-        "why": "小项目完整闭环的范例，看一个人如何把兴趣做成可玩的东西"
-      }
-    ],
-    "closing": "今天最该动手的是查一遍你的编辑器插件来源，其余当灵感。",
-    "date": "2026-10-31",
-    "generated_at": "2026-10-31T09:45:05+08:00",
-    "weather": {
-      "city": "嘉定区",
-      "region": "上海市, 中国",
-      "desc": "雾",
-      "tmax": 23,
-      "tmin": 11,
-      "rain": 0
-    },
-    "image": {
-      "title": "往昔帝国的幽影",
-      "copyright": "圣巴尔多禄茂教堂，法兰克福，德国 (© AlxeyPnferov/Getty Images)",
-      "url": "https://www.bing.com/th?id=OHR.FrankfurtHalloween_ZH-CN5998782698_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "page": "https://www.bing.com"
-    }
-  },
-  {
-    "hot": [
-      {
         "title": "TCP 释放后使用漏洞 CVE-2026-98432（CVSS 9.8）",
         "url": "https://atlasum.net/blog/cve-2026-98432-linux-ipv4-tcp-uaf",
         "why": "Linux 内核 TCP 栈满分漏洞，跑服务器的都该看看影响面"
@@ -1405,6 +1357,54 @@
       "title": "掠过海面",
       "copyright": "俯瞰挪威特罗姆瑟的索马若伊大桥 (© Roberto Moiola/Sysaworld/Getty Images)",
       "url": "https://www.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "page": "https://www.bing.com"
+    }
+  },
+  {
+    "hot": [
+      {
+        "title": "deepseek翻唱《One Last Kiss》感谢大肥鱼来到我的世界【AI MV大赛】",
+        "url": "https://b23.tv/BV1iR1TzmEis",
+        "why": "星落落_oi · 126 万播放，命中你在意的技术/知识方向"
+      },
+      {
+        "title": "「第一人称」真实的《狮驼岭》有多恐怖？【AI全民制作人】",
+        "url": "https://b23.tv/BV1dw1gzDErU",
+        "why": "Sora_Vex · 218 万播放，命中你在意的技术/知识方向"
+      },
+      {
+        "title": "Claude and I found a dwarf planet candidate",
+        "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+        "why": "Hacker News 202 分 · joshuawolk.com"
+      },
+      {
+        "title": "Post-Quantum Encryption Adoption",
+        "url": "https://radar.cloudflare.com/post-quantum",
+        "why": "Hacker News 134 分 · radar.cloudflare.com"
+      }
+    ],
+    "growth": [
+      {
+        "title": "派早报：Anthropic 否认 Claude 故意破坏行为",
+        "url": "https://sspai.com/post/119766",
+        "why": "少数派：具体可操作的效率/生活议题"
+      }
+    ],
+    "closing": "今天只看一条的话：deepseek翻唱《One Last Kiss》感谢大肥鱼来到我的世界【AI MV大赛】",
+    "date": "2026-11-30",
+    "generated_at": "2026-11-30T11:39:25+08:00",
+    "weather": {
+      "city": "嘉定区",
+      "region": "上海市, 中国",
+      "desc": "晴",
+      "tmax": 22,
+      "tmin": 8,
+      "rain": 0
+    },
+    "image": {
+      "title": "滑移中的斯凯岛",
+      "copyright": "奎雷英，特罗特尼什半岛，斯凯岛，苏格兰 (© Matt Anderson Photography/Getty Images)",
+      "url": "https://www.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "page": "https://www.bing.com"
     }
   }
