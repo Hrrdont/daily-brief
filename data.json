@@ -1,48 +1,48 @@
 {
   "hot": [
     {
-      "title": "deepseek翻唱《One Last Kiss》感谢大肥鱼来到我的世界【AI MV大赛】",
-      "url": "https://b23.tv/BV1iR1TzmEis",
-      "why": "星落落_oi · 126 万播放，命中你在意的技术/知识方向"
+      "title": "亚马逊透露 AI 驱动的字处理和电子表格应用挑战微软",
+      "url": "https://www.solidot.org/story?sid=86038",
+      "why": "Solidot · 中文科技新闻，今天 B站 热榜抓不到时的替代"
     },
     {
-      "title": "「第一人称」真实的《狮驼岭》有多恐怖？【AI全民制作人】",
-      "url": "https://b23.tv/BV1dw1gzDErU",
-      "why": "Sora_Vex · 218 万播放，命中你在意的技术/知识方向"
+      "title": "由于 AI slop 大量涌入 Valve 取消明年 2 月的 Steam 新品节",
+      "url": "https://www.solidot.org/story?sid=86037",
+      "why": "Solidot · 中文科技新闻，今天 B站 热榜抓不到时的替代"
     },
     {
-      "title": "Claude and I found a dwarf planet candidate",
-      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-      "why": "Hacker News 202 分 · joshuawolk.com"
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "url": "https://cirg.org/statements/1/",
+      "why": "Hacker News 675 分 · cirg.org"
     },
     {
-      "title": "Post-Quantum Encryption Adoption",
-      "url": "https://radar.cloudflare.com/post-quantum",
-      "why": "Hacker News 134 分 · radar.cloudflare.com"
+      "title": "Bob's Company",
+      "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+      "why": "Hacker News 56 分 · lucumr.pocoo.org"
     }
   ],
   "growth": [
     {
-      "title": "派早报：Anthropic 否认 Claude 故意破坏行为",
-      "url": "https://sspai.com/post/119766",
+      "title": "社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧",
+      "url": "https://sspai.com/post/119862",
       "why": "少数派：具体可操作的效率/生活议题"
     }
   ],
-  "closing": "今天只看一条的话：deepseek翻唱《One Last Kiss》感谢大肥鱼来到我的世界【AI MV大赛】",
-  "date": "2026-11-30",
-  "generated_at": "2026-11-30T11:39:25+08:00",
+  "closing": "今天只看一条的话：亚马逊透露 AI 驱动的字处理和电子表格应用挑战微软",
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T19:07:52+08:00",
   "weather": {
     "city": "嘉定区",
     "region": "上海市, 中国",
-    "desc": "晴",
+    "desc": "多云",
     "tmax": 22,
-    "tmin": 8,
+    "tmin": 10,
     "rain": 0
   },
   "image": {
-    "title": "滑移中的斯凯岛",
-    "copyright": "奎雷英，特罗特尼什半岛，斯凯岛，苏格兰 (© Matt Anderson Photography/Getty Images)",
-    "url": "https://www.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+    "title": "帝企鹅的家园",
+    "copyright": "帝企鹅，毛德皇后地，南极洲 (© Stefan Christmann/Nature Picture Library)",
+    "url": "https://www.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
     "page": "https://www.bing.com"
   }
 }
