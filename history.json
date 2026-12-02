@@ -2,54 +2,6 @@
   {
     "hot": [
       {
-        "title": "HackerBooks：把 HN 上被提到的书做成可检索站点",
-        "url": "https://hackerbooks.org",
-        "why": "HN 高分，等于让社区替你筛过一遍技术人真正在读的书。"
-      },
-      {
-        "title": "Nibnib：解压速度极端的图像压缩方案",
-        "url": "https://github.com/raphlinus/nibnib",
-        "why": "作者是字体与图形老手，压缩思路值得做性能的人读源码。"
-      },
-      {
-        "title": "夏普 Telios：20 多年前 Handheld PC 里的少数派",
-        "url": "https://sspai.com/post/116991",
-        "why": "小众硬件的取舍史，对今天做设备与交互设计仍有参照。"
-      }
-    ],
-    "growth": [
-      {
-        "title": "Ask HN：注重隐私的电视怎么选",
-        "url": "https://news.ycombinator.com/item?id=50328896",
-        "why": "评论区是真实踩坑清单，可照着核对自己家的电视设置。"
-      },
-      {
-        "title": "美国数据中心：一万多条市议会意见可听",
-        "url": "https://www.americansentiment.com/datacenters",
-        "why": "把公共听证变成可查数据，练习从一手材料里自己下判断。"
-      }
-    ],
-    "closing": "今天值得看的是别人替你筛过的书单、一个极端性能的压缩实现，以及一份可核对的真实意见数据。",
-    "date": "2026-11-02",
-    "generated_at": "2026-11-02T09:44:11+08:00",
-    "weather": {
-      "city": "嘉定区",
-      "region": "上海市, 中国",
-      "desc": "小雨",
-      "tmax": 20,
-      "tmin": 13,
-      "rain": 100
-    },
-    "image": {
-      "title": "写在冰上的未来",
-      "copyright": "北极熊和幼崽，哈得孙湾畔，马尼托巴省，加拿大 (© Danita Delimont/Adobe Stock)",
-      "url": "https://www.bing.com/th?id=OHR.HudsonBear_ZH-CN6630706907_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "page": "https://www.bing.com"
-    }
-  },
-  {
-    "hot": [
-      {
         "title": "Astra 能读写权重来改进 Qwen",
         "url": "https://rikiyat.github.io/blog/weight-space-programming/",
         "why": "直接在权重空间做编程改模型，比微调更底层，值得看思路"
@@ -1405,6 +1357,59 @@
       "title": "帝企鹅的家园",
       "copyright": "帝企鹅，毛德皇后地，南极洲 (© Stefan Christmann/Nature Picture Library)",
       "url": "https://www.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "page": "https://www.bing.com"
+    }
+  },
+  {
+    "hot": [
+      {
+        "title": "深度拆解DeepSeek开源Deepinfer！国模配国卡！华为昇腾商业闭环跑通了！",
+        "url": "https://b23.tv/BV1ZM1zzuErW",
+        "why": "喵工智能KONG · 34 万播放，命中你在意的技术/知识方向"
+      },
+      {
+        "title": "【合集】大肥鱼害得我跟辅导员组成家庭了！【用猫和老鼠形式打开肥鱼】【人和肥鱼情书篇合集】【AI演绎小剧场】",
+        "url": "https://b23.tv/BV15K1Yz7Ev2",
+        "why": "双叶吸咖喱 · 61 万播放，命中你在意的技术/知识方向"
+      },
+      {
+        "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
+        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+        "why": "Hacker News 513 分 · nsa.gov"
+      },
+      {
+        "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+        "url": "https://deepmind.google/models/gemma/cellgemma/",
+        "why": "Hacker News 484 分 · deepmind.google"
+      }
+    ],
+    "growth": [
+      {
+        "title": "科技爱好者周刊（第 420 期）：最分心的一年",
+        "url": "http://www.ruanyifeng.com/blog/2026/11/weekly-issue-420.html",
+        "why": "阮一峰周刊：偏工程与视野，适合周末慢读"
+      },
+      {
+        "title": "一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框",
+        "url": "https://sspai.com/post/119918",
+        "why": "少数派：具体可操作的效率/生活议题"
+      }
+    ],
+    "closing": "今天只看一条的话：深度拆解DeepSeek开源Deepinfer！国模配国卡！华为昇腾商业闭环跑通了！",
+    "date": "2026-12-03",
+    "generated_at": "2026-12-03T01:45:42+08:00",
+    "weather": {
+      "city": "嘉定区",
+      "region": "上海市, 中国",
+      "desc": "阴",
+      "tmax": 20,
+      "tmin": 12,
+      "rain": 14
+    },
+    "image": {
+      "title": "扎根历史",
+      "copyright": "拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度 (© Vincent Grafhorst/Minden Pictures)",
+      "url": "https://www.bing.com/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "page": "https://www.bing.com"
     }
   }
