@@ -2,54 +2,6 @@
   {
     "hot": [
       {
-        "title": "Astra 能读写权重来改进 Qwen",
-        "url": "https://rikiyat.github.io/blog/weight-space-programming/",
-        "why": "直接在权重空间做编程改模型，比微调更底层，值得看思路"
-      },
-      {
-        "title": "DiscImageStudio：把可见图案烧录到 CD/DVD/蓝光光盘",
-        "url": "https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio",
-        "why": "开源硬件折腾的浪漫，光盘刻绘原理和实现都值得一看"
-      },
-      {
-        "title": "美团发布 LongCat-2.5 模型",
-        "url": "https://sspai.com/post/118232",
-        "why": "国产大模型又一新玩家，看它和现有模型差在哪"
-      }
-    ],
-    "growth": [
-      {
-        "title": "Hacker Times：致敬纽约时报版式的 Hacker News",
-        "url": "https://hackertimes.ca/",
-        "why": "把信息流做成报纸排版，是练审美和阅读节奏的好样本"
-      },
-      {
-        "title": "派评：近期值得关注的 App",
-        "url": "https://sspai.com/post/118240",
-        "why": "智能点击器和旧 iPhone 相机解锁，都是能立刻上手验证的工具"
-      }
-    ],
-    "closing": "今天值得动手的多过值得读的：去改一次权重、刻一张盘，比刷十条新闻实在。",
-    "date": "2026-11-03",
-    "generated_at": "2026-11-03T11:39:24+08:00",
-    "weather": {
-      "city": "嘉定区",
-      "region": "上海市, 中国",
-      "desc": "小毛毛雨",
-      "tmax": 20,
-      "tmin": 12,
-      "rain": 25
-    },
-    "image": {
-      "title": "群峰间的宁静",
-      "copyright": "布莱埃斯湖，法内斯-塞内斯-布莱埃斯湖自然公园，多洛米蒂山脉，意大利 (© leonid_tit/Getty Images)",
-      "url": "https://www.bing.com/th?id=OHR.AlpineBraies_ZH-CN7307997866_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "page": "https://www.bing.com"
-    }
-  },
-  {
-    "hot": [
-      {
         "title": "Jailbreaking my car's navigation system just so I can change the time",
         "url": "https://blog.nns.ee/2026/11/02/renault-hack/",
         "why": "为改个时间就逆向车机，硬件折腾的真实样本，过程比结果好看。"
@@ -1410,6 +1362,59 @@
       "title": "扎根历史",
       "copyright": "拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度 (© Vincent Grafhorst/Minden Pictures)",
       "url": "https://www.bing.com/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "page": "https://www.bing.com"
+    }
+  },
+  {
+    "hot": [
+      {
+        "title": "停电啦，还能做生意吗？【AI全民制作人】",
+        "url": "https://b23.tv/BV1Fx1SzBEEH",
+        "why": "随意饮食店 · 65 万播放，命中你在意的技术/知识方向"
+      },
+      {
+        "title": "《底层代码の冲突》",
+        "url": "https://b23.tv/BV1rdkBzqEB9",
+        "why": "伤心欲茄222 · 122 万播放，命中你在意的技术/知识方向"
+      },
+      {
+        "title": "Prelude 9B open European model",
+        "url": "https://openeurollm.eu/blog/prelude-announcement",
+        "why": "Hacker News 558 分 · openeurollm.eu"
+      },
+      {
+        "title": "NixOS 26.11",
+        "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+        "why": "Hacker News 195 分 · nixos.org"
+      }
+    ],
+    "growth": [
+      {
+        "title": "科技爱好者周刊（第 421 期）：AI 的疯狂造富",
+        "url": "http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html",
+        "why": "阮一峰周刊：偏工程与视野，适合周末慢读"
+      },
+      {
+        "title": "又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊",
+        "url": "https://sspai.com/post/119984",
+        "why": "少数派：具体可操作的效率/生活议题"
+      }
+    ],
+    "closing": "今天只看一条的话：停电啦，还能做生意吗？【AI全民制作人】",
+    "date": "2026-12-04",
+    "generated_at": "2026-12-04T05:44:21+08:00",
+    "weather": {
+      "city": "嘉定区",
+      "region": "上海市, 中国",
+      "desc": "小毛毛雨",
+      "tmax": 21,
+      "tmin": 13,
+      "rain": 12
+    },
+    "image": {
+      "title": "让野外的斑点身影长存",
+      "copyright": "雌猎豹与幼崽，桑布鲁地区，肯尼亚 (© Andy Rouse/Nature Picture Library)",
+      "url": "https://www.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "page": "https://www.bing.com"
     }
   }

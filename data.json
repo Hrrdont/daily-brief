@@ -1,53 +1,53 @@
 {
   "hot": [
     {
-      "title": "深度拆解DeepSeek开源Deepinfer！国模配国卡！华为昇腾商业闭环跑通了！",
-      "url": "https://b23.tv/BV1ZM1zzuErW",
-      "why": "喵工智能KONG · 34 万播放，命中你在意的技术/知识方向"
+      "title": "停电啦，还能做生意吗？【AI全民制作人】",
+      "url": "https://b23.tv/BV1Fx1SzBEEH",
+      "why": "随意饮食店 · 65 万播放，命中你在意的技术/知识方向"
     },
     {
-      "title": "【合集】大肥鱼害得我跟辅导员组成家庭了！【用猫和老鼠形式打开肥鱼】【人和肥鱼情书篇合集】【AI演绎小剧场】",
-      "url": "https://b23.tv/BV15K1Yz7Ev2",
-      "why": "双叶吸咖喱 · 61 万播放，命中你在意的技术/知识方向"
+      "title": "《底层代码の冲突》",
+      "url": "https://b23.tv/BV1rdkBzqEB9",
+      "why": "伤心欲茄222 · 122 万播放，命中你在意的技术/知识方向"
     },
     {
-      "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
-      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-      "why": "Hacker News 513 分 · nsa.gov"
+      "title": "Prelude 9B open European model",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "why": "Hacker News 558 分 · openeurollm.eu"
     },
     {
-      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
-      "url": "https://deepmind.google/models/gemma/cellgemma/",
-      "why": "Hacker News 484 分 · deepmind.google"
+      "title": "NixOS 26.11",
+      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+      "why": "Hacker News 195 分 · nixos.org"
     }
   ],
   "growth": [
     {
-      "title": "科技爱好者周刊（第 420 期）：最分心的一年",
-      "url": "http://www.ruanyifeng.com/blog/2026/11/weekly-issue-420.html",
+      "title": "科技爱好者周刊（第 421 期）：AI 的疯狂造富",
+      "url": "http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html",
       "why": "阮一峰周刊：偏工程与视野，适合周末慢读"
     },
     {
-      "title": "一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框",
-      "url": "https://sspai.com/post/119918",
+      "title": "又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊",
+      "url": "https://sspai.com/post/119984",
       "why": "少数派：具体可操作的效率/生活议题"
     }
   ],
-  "closing": "今天只看一条的话：深度拆解DeepSeek开源Deepinfer！国模配国卡！华为昇腾商业闭环跑通了！",
-  "date": "2026-12-03",
-  "generated_at": "2026-12-03T01:45:42+08:00",
+  "closing": "今天只看一条的话：停电啦，还能做生意吗？【AI全民制作人】",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T05:44:21+08:00",
   "weather": {
     "city": "嘉定区",
     "region": "上海市, 中国",
-    "desc": "阴",
-    "tmax": 20,
-    "tmin": 12,
-    "rain": 14
+    "desc": "小毛毛雨",
+    "tmax": 21,
+    "tmin": 13,
+    "rain": 12
   },
   "image": {
-    "title": "扎根历史",
-    "copyright": "拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度 (© Vincent Grafhorst/Minden Pictures)",
-    "url": "https://www.bing.com/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+    "title": "让野外的斑点身影长存",
+    "copyright": "雌猎豹与幼崽，桑布鲁地区，肯尼亚 (© Andy Rouse/Nature Picture Library)",
+    "url": "https://www.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
     "page": "https://www.bing.com"
   }
 }
