@@ -2,54 +2,6 @@
   {
     "hot": [
       {
-        "title": "Jailbreaking my car's navigation system just so I can change the time",
-        "url": "https://blog.nns.ee/2026/11/02/renault-hack/",
-        "why": "为改个时间就逆向车机，硬件折腾的真实样本，过程比结果好看。"
-      },
-      {
-        "title": "Stringman, an $800 open-source room scale gripper robot",
-        "url": "https://neufangled.com/",
-        "why": "800 美元的开源房间级抓取机器人，能自己复刻的硬件项目不多见。"
-      },
-      {
-        "title": "The Internals of PostgreSQL",
-        "url": "https://www.interdb.jp/pg/index.html",
-        "why": "数据库内核的免费系统教程，写 SQL 之外想懂存储和事务就看它。"
-      }
-    ],
-    "growth": [
-      {
-        "title": "科技爱好者周刊（第 416 期）：编程已经面目全非",
-        "url": "http://www.ruanyifeng.com/blog/2026/10/weekly-issue-416.html",
-        "why": "阮一峰对 AI 改写编程这件事的观察，读完能校准自己的学习方向。"
-      },
-      {
-        "title": "Safari introduces Adaptive Dark Mode in 27.3",
-        "url": "https://webkit.org/blog/18541/introducing-adaptive-dark-mode/",
-        "why": "看浏览器怎么用算法处理对比度，是审美与工程结合的具体案例。"
-      }
-    ],
-    "closing": "今天值得看的是别人亲手拆开的系统和亲手踩过的坑，而不是又一轮模型发布。",
-    "date": "2026-11-04",
-    "generated_at": "2026-11-04T10:37:51+08:00",
-    "weather": {
-      "city": "嘉定区",
-      "region": "上海市, 中国",
-      "desc": "强阵雨",
-      "tmax": 19,
-      "tmin": 15,
-      "rain": 100
-    },
-    "image": {
-      "title": "泛舟如画秋林",
-      "copyright": "五彩落羽杉间划船的人们，宣城，安徽省，中国 (© Jackal Pan/Getty Images)",
-      "url": "https://www.bing.com/th?id=OHR.AutumnChina_ZH-CN7665959692_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "page": "https://www.bing.com"
-    }
-  },
-  {
-    "hot": [
-      {
         "title": "AI 正在迫使我们偿还 40 年的技术债",
         "url": "https://spectrum.ieee.org/ai-in-cybersecurity-php2shell-vulnerability",
         "why": "讲 AI 如何把陈年漏洞变成真问题，做工程的人该看"
@@ -1415,6 +1367,59 @@
       "title": "让野外的斑点身影长存",
       "copyright": "雌猎豹与幼崽，桑布鲁地区，肯尼亚 (© Andy Rouse/Nature Picture Library)",
       "url": "https://www.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "page": "https://www.bing.com"
+    }
+  },
+  {
+    "hot": [
+      {
+        "title": "肥鱼，你校园跑怎么跑出第一宇宙速度的？【人和肥鱼07】【AI演绎小剧场】",
+        "url": "https://b23.tv/BV1qckxzdEdz",
+        "why": "双叶吸咖喱 · 49 万播放，命中你在意的技术/知识方向"
+      },
+      {
+        "title": "在B站就能玩到的爆破和搜打撤，点击即玩！【B站AI创造公开赛】",
+        "url": "https://b23.tv/BV1gYkpzME33",
+        "why": "土豆味小哲 · 20 万播放，命中你在意的技术/知识方向"
+      },
+      {
+        "title": "My OpenAI Dot made a discovery without me asking",
+        "url": "https://echo.ls/dots-cwc/",
+        "why": "Hacker News 277 分 · echo.ls"
+      },
+      {
+        "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+        "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+        "why": "Hacker News 94 分 · github.com"
+      }
+    ],
+    "growth": [
+      {
+        "title": "科技爱好者周刊（第 421 期）：AI 的疯狂造富",
+        "url": "http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html",
+        "why": "阮一峰周刊：偏工程与视野，适合周末慢读"
+      },
+      {
+        "title": "本周看什么 | 最近值得一看的 9 部作品",
+        "url": "https://sspai.com/post/120038",
+        "why": "少数派：具体可操作的效率/生活议题"
+      }
+    ],
+    "closing": "今天只看一条的话：肥鱼，你校园跑怎么跑出第一宇宙速度的？【人和肥鱼07】【AI演绎小剧场】",
+    "date": "2026-12-05",
+    "generated_at": "2026-12-05T11:46:32+08:00",
+    "weather": {
+      "city": "嘉定区",
+      "region": "上海市, 中国",
+      "desc": "小毛毛雨",
+      "tmax": 26,
+      "tmin": 17,
+      "rain": 47
+    },
+    "image": {
+      "title": "水岸边的生命",
+      "copyright": "鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国 (© Diana Robinson Photography/Getty Images)",
+      "url": "https://www.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "page": "https://www.bing.com"
     }
   }
