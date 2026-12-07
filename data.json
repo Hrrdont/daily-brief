@@ -1,48 +1,48 @@
 {
   "hot": [
     {
-      "title": "【AI娘在大学】5~8集合集篇",
-      "url": "https://b23.tv/BV1yokhzXEdz",
-      "why": "互联网即现实 · 75 万播放，命中你在意的技术/知识方向"
+      "title": "腾讯发布 HyMath：让开源模型成为数学家的可靠研究助手",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "why": "开源模型做数学研究助手，HN 820 分，看它怎么把工具调用和证明结合。"
     },
     {
-      "title": "带着2026年的AI穿越回2008，它能帮我抓到凶手吗",
-      "url": "https://b23.tv/BV1hMkWzVEXW",
-      "why": "富贵平安yyy · 99 万播放，命中你在意的技术/知识方向"
+      "title": "匿名 Lean 形式化证明：奇点消解",
+      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+      "why": "代数几何大定理被 Lean 形式化，数学与编程交叉的硬核进展。"
     },
     {
-      "title": "Owls in Towels",
-      "url": "https://owlsintowels.org/",
-      "why": "Hacker News 199 分 · owlsintowels.org"
-    },
-    {
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "why": "Hacker News 950 分 · anthropic.com"
+      "title": "MediaTek MT7601U USB WiFi 网卡开源固件",
+      "url": "https://github.com/matu6968/open-mt7601u-fw",
+      "why": "给廉价网卡写开源固件，硬件折腾党可复现的逆向与驱动实践。"
     }
   ],
   "growth": [
     {
-      "title": "具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证",
-      "url": "https://sspai.com/prime/story/inside-release-notes-261205",
-      "why": "少数派：具体可操作的效率/生活议题"
+      "title": "LaunchOS：给念旧的你一个原生旧版启动台",
+      "url": "https://sspai.com/post/103701",
+      "why": "把怀旧需求做成可用的替代品，学如何用产品思维解决自己的小痛点。"
+    },
+    {
+      "title": "爆肝几十亿 token，用 AI 补全 12 小时游戏配音",
+      "url": "https://b23.tv/BV1xzkCz9E3r",
+      "why": "大规模 AI 语音落地全过程，可验证的工程化取舍比鸡汤有用。"
     }
   ],
-  "closing": "今天只看一条的话：【AI娘在大学】5~8集合集篇",
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06T11:25:45+08:00",
+  "closing": "今天值得看的是数学形式化与开源硬件，成长向选可复现的工程实践。",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T11:45:15+08:00",
   "weather": {
     "city": "嘉定区",
     "region": "上海市, 中国",
-    "desc": "雷阵雨",
-    "tmax": 28,
-    "tmin": 17,
-    "rain": 69
+    "desc": "小毛毛雨",
+    "tmax": 23,
+    "tmin": 12,
+    "rain": 80
   },
   "image": {
-    "title": "童话般的全景",
-    "copyright": "俯瞰多瑙河的渔人堡，布达佩斯，匈牙利 (© ZoltanGabor/Getty Images)",
-    "url": "https://www.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+    "title": "冬日的静谧雪境",
+    "copyright": "喀纳斯冬日雪景，新疆，中国 (© HuanPhoto/Shutterstock)",
+    "url": "https://www.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
     "page": "https://www.bing.com"
   }
 }
