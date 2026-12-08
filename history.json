@@ -2,54 +2,6 @@
   {
     "hot": [
       {
-        "title": "Libghostty 1.0：Mitchell Hashimoto 的终端模拟器库正式发布",
-        "url": "https://mitchellh.com/writing/libghostty-1-0",
-        "why": "做终端或想了解高性能渲染架构的人，这是难得的工程复盘"
-      },
-      {
-        "title": "用 Jev 让 Opus 当裁判：准确率不变，成本降到四分之一",
-        "url": "https://hightouch.com/blog/llm-judges-identity-resolution",
-        "why": "想省钱又保质量的 LLM 评测方案，附真实业务数据"
-      },
-      {
-        "title": "Firecracker VM 逃逸：PwnEscape 第二部分",
-        "url": "https://pwn.ai/blog/firecracker-escape",
-        "why": "云多租户隔离的安全边界到底有多硬，看实战拆解"
-      }
-    ],
-    "growth": [
-      {
-        "title": "从 Linux 到维基百科：志愿者如何构建互联网",
-        "url": "https://www.solidot.org/story?sid=85820",
-        "why": "理解开源协作为何能跑赢公司制，有理论和案例支撑"
-      },
-      {
-        "title": "我参观了宇树工厂，反而更看好西方",
-        "url": "https://josef.cn/blog/unitree",
-        "why": "一手工厂观察，训练你从产线细节推断产业判断"
-      }
-    ],
-    "closing": "今天挑的是能动手验证的工程与协作样本，少看结论多看过程。",
-    "date": "2026-11-07",
-    "generated_at": "2026-11-07T10:17:40+08:00",
-    "weather": {
-      "city": "嘉定区",
-      "region": "上海市, 中国",
-      "desc": "阴",
-      "tmax": 19,
-      "tmin": 14,
-      "rain": 29
-    },
-    "image": {
-      "title": "归来的草原巨兽",
-      "copyright": "草原上的一头野牛，西奥多·罗斯福国家公园，北达科他州，美国 (© Tandem Stock/Adobe Stock)",
-      "url": "https://www.bing.com/th?id=OHR.DakotaBison_ZH-CN2302503868_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "page": "https://www.bing.com"
-    }
-  },
-  {
-    "hot": [
-      {
         "title": "微软研究院 AI Frontiers 团队解散",
         "url": "https://hunch.net/?p=13764006",
         "why": "看一线研究者如何复盘大厂研究组织的退场，比读公关稿真实。"
@@ -1420,6 +1372,54 @@
       "title": "冬日的静谧雪境",
       "copyright": "喀纳斯冬日雪景，新疆，中国 (© HuanPhoto/Shutterstock)",
       "url": "https://www.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "page": "https://www.bing.com"
+    }
+  },
+  {
+    "hot": [
+      {
+        "title": "Linux 内核 4.11 起存在未授权用户劫持 TCP 端口漏洞",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+        "why": "影响面横跨近十年内核，运维和自建服务的人该马上评估"
+      },
+      {
+        "title": "在 Zoom 自定义视频编解码器中发现零日 RCE",
+        "url": "https://mrbruh.com/zoom/",
+        "why": "完整披露挖掘思路，想学漏洞研究的可当实战教程读"
+      },
+      {
+        "title": "SonicBoom 0.1.0 发布：去 PyTorch 的 AI 编译器平替",
+        "url": "https://www.solidot.org/story?sid=86106",
+        "why": "想摆脱 PyTorch 部署包袱、缩短依赖链的人值得看"
+      }
+    ],
+    "growth": [
+      {
+        "title": "感谢 HN：六年数学之路",
+        "url": "https://news.ycombinator.com/item?id=50798828",
+        "why": "真实六年学习轨迹，比任何自律鸡汤都更能校准你的节奏"
+      },
+      {
+        "title": "Ask HN：学习是在浪费时间吗？",
+        "url": "https://news.ycombinator.com/item?id=50797973",
+        "why": "看程序员怎么判断学习投入产出，帮你重估自己的时间账"
+      }
+    ],
+    "closing": "今天值得看的是安全漏洞的实打实细节，和两条关于「怎么学」的诚实讨论。",
+    "date": "2026-12-08",
+    "generated_at": "2026-12-08T15:50:29+08:00",
+    "weather": {
+      "city": "嘉定区",
+      "region": "上海市, 中国",
+      "desc": "阵雨",
+      "tmax": 11,
+      "tmin": 8,
+      "rain": 98
+    },
+    "image": {
+      "title": "北极光之舞",
+      "copyright": "北极光下白雪覆盖的森林，莱维，拉普兰，芬兰 (© Roberto Moiola/Getty Images)",
+      "url": "https://www.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "page": "https://www.bing.com"
     }
   }

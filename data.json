@@ -1,48 +1,48 @@
 {
   "hot": [
     {
-      "title": "腾讯发布 HyMath：让开源模型成为数学家的可靠研究助手",
-      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-      "why": "开源模型做数学研究助手，HN 820 分，看它怎么把工具调用和证明结合。"
+      "title": "Linux 内核 4.11 起存在未授权用户劫持 TCP 端口漏洞",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "why": "影响面横跨近十年内核，运维和自建服务的人该马上评估"
     },
     {
-      "title": "匿名 Lean 形式化证明：奇点消解",
-      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
-      "why": "代数几何大定理被 Lean 形式化，数学与编程交叉的硬核进展。"
+      "title": "在 Zoom 自定义视频编解码器中发现零日 RCE",
+      "url": "https://mrbruh.com/zoom/",
+      "why": "完整披露挖掘思路，想学漏洞研究的可当实战教程读"
     },
     {
-      "title": "MediaTek MT7601U USB WiFi 网卡开源固件",
-      "url": "https://github.com/matu6968/open-mt7601u-fw",
-      "why": "给廉价网卡写开源固件，硬件折腾党可复现的逆向与驱动实践。"
+      "title": "SonicBoom 0.1.0 发布：去 PyTorch 的 AI 编译器平替",
+      "url": "https://www.solidot.org/story?sid=86106",
+      "why": "想摆脱 PyTorch 部署包袱、缩短依赖链的人值得看"
     }
   ],
   "growth": [
     {
-      "title": "LaunchOS：给念旧的你一个原生旧版启动台",
-      "url": "https://sspai.com/post/103701",
-      "why": "把怀旧需求做成可用的替代品，学如何用产品思维解决自己的小痛点。"
+      "title": "感谢 HN：六年数学之路",
+      "url": "https://news.ycombinator.com/item?id=50798828",
+      "why": "真实六年学习轨迹，比任何自律鸡汤都更能校准你的节奏"
     },
     {
-      "title": "爆肝几十亿 token，用 AI 补全 12 小时游戏配音",
-      "url": "https://b23.tv/BV1xzkCz9E3r",
-      "why": "大规模 AI 语音落地全过程，可验证的工程化取舍比鸡汤有用。"
+      "title": "Ask HN：学习是在浪费时间吗？",
+      "url": "https://news.ycombinator.com/item?id=50797973",
+      "why": "看程序员怎么判断学习投入产出，帮你重估自己的时间账"
     }
   ],
-  "closing": "今天值得看的是数学形式化与开源硬件，成长向选可复现的工程实践。",
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T11:45:15+08:00",
+  "closing": "今天值得看的是安全漏洞的实打实细节，和两条关于「怎么学」的诚实讨论。",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T15:50:29+08:00",
   "weather": {
     "city": "嘉定区",
     "region": "上海市, 中国",
-    "desc": "小毛毛雨",
-    "tmax": 23,
-    "tmin": 12,
-    "rain": 80
+    "desc": "阵雨",
+    "tmax": 11,
+    "tmin": 8,
+    "rain": 98
   },
   "image": {
-    "title": "冬日的静谧雪境",
-    "copyright": "喀纳斯冬日雪景，新疆，中国 (© HuanPhoto/Shutterstock)",
-    "url": "https://www.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+    "title": "北极光之舞",
+    "copyright": "北极光下白雪覆盖的森林，莱维，拉普兰，芬兰 (© Roberto Moiola/Getty Images)",
+    "url": "https://www.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
     "page": "https://www.bing.com"
   }
 }
