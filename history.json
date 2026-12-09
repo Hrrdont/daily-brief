@@ -2,54 +2,6 @@
   {
     "hot": [
       {
-        "title": "微软研究院 AI Frontiers 团队解散",
-        "url": "https://hunch.net/?p=13764006",
-        "why": "看一线研究者如何复盘大厂研究组织的退场，比读公关稿真实。"
-      },
-      {
-        "title": "10 美元的 OpenStick 能跑什么家庭实验室",
-        "url": "https://blog.bosscher.ch/posts/openstick/",
-        "why": "极低预算折腾自托管服务的实操清单，硬件党可直接抄作业。"
-      },
-      {
-        "title": "用四个 2 拼出任意整数",
-        "url": "https://eli.thegreenplace.net/2025/making-any-integer-with-four-2s/",
-        "why": "一道能自己动手验证的数学构造题，读完可以立刻写代码试。"
-      }
-    ],
-    "growth": [
-      {
-        "title": "一个 05 后的个人数码编年史",
-        "url": "https://sspai.com/post/116750",
-        "why": "看同龄人怎么用具体设备记录成长，比空谈自律更有参照。"
-      },
-      {
-        "title": "GitHub 新 PR 概览页公开预览",
-        "url": "https://github.blog/changelog/2026-11-05-new-pull-request-overview-page-in-public-preview/",
-        "why": "改的是你每天要用的界面，顺手试一遍就知道值不值得改习惯。"
-      }
-    ],
-    "closing": "今天值得花时间的是那些能亲手验证的东西：一台十美元的小机器、一道四个 2 的题、一个你天天点开的页面。",
-    "date": "2026-11-08",
-    "generated_at": "2026-11-08T09:45:05+08:00",
-    "weather": {
-      "city": "嘉定区",
-      "region": "上海市, 中国",
-      "desc": "阵雨",
-      "tmax": 19,
-      "tmin": 14,
-      "rain": 100
-    },
-    "image": {
-      "title": "光芒四射的节日",
-      "copyright": "排灯节灯笼，孟买，马哈拉施特拉邦，印度 (© Dinodia Photo/Getty Images)",
-      "url": "https://www.bing.com/th?id=OHR.DiwaliLamps_ZH-CN2462894749_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "page": "https://www.bing.com"
-    }
-  },
-  {
-    "hot": [
-      {
         "title": "KetchUp：用 Rust 和 WebGPU 打造的开源 SketchUp 替代品",
         "url": "https://ketchup3d.github.io/app/",
         "why": "浏览器里跑 3D 建模，Rust+WebGPU 技术栈值得拆开看"
@@ -1420,6 +1372,54 @@
       "title": "北极光之舞",
       "copyright": "北极光下白雪覆盖的森林，莱维，拉普兰，芬兰 (© Roberto Moiola/Getty Images)",
       "url": "https://www.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "page": "https://www.bing.com"
+    }
+  },
+  {
+    "hot": [
+      {
+        "title": "Anneal – 用 Lean 4 对 Rust 程序做形式化验证",
+        "url": "https://github.com/google/anneal",
+        "why": "Google 出手把 Lean 4 接到 Rust 上，想写可信代码的人该看看这条路走不走得通。"
+      },
+      {
+        "title": "Nano Banana 3 发布",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "why": "Google 图像模型新版本，HN 近千分，值得亲手试一下它比上一代强在哪。"
+      },
+      {
+        "title": "Chrome 配置签名从 P-256 换成 MLDSA+P-256 混合后量子方案",
+        "url": "https://twitter.com/paulmillr/status/2129049156719427881",
+        "why": "后量子迁移真落地了，看浏览器怎么在兼容与安全之间做取舍。"
+      }
+    ],
+    "growth": [
+      {
+        "title": "The Intel 8087 chip: logarithm algorithms",
+        "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+        "why": "拆解老芯片怎么用微码算对数，读完你对浮点和查表会有实感。"
+      },
+      {
+        "title": "Windows Subsystem for macOS",
+        "url": "https://github.com/mxhm11cr/WSM",
+        "why": "一个人硬啃跨系统兼容层的源码，是练系统编程手感的好素材。"
+      }
+    ],
+    "closing": "今天挑的都是能动手验证的硬东西：形式化验证、后量子签名、老芯片算法，比刷新闻值。",
+    "date": "2026-12-09",
+    "generated_at": "2026-12-09T15:01:38+08:00",
+    "weather": {
+      "city": "嘉定区",
+      "region": "上海市, 中国",
+      "desc": "小毛毛雨",
+      "tmax": 9,
+      "tmin": 7,
+      "rain": 81
+    },
+    "image": {
+      "title": "历史的金色光芒",
+      "copyright": "阿波罗神庙，锡德古城，安塔利亚，土耳其 (© ozgurdonmaz/Getty Images)",
+      "url": "https://www.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "page": "https://www.bing.com"
     }
   }
