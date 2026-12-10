@@ -1,48 +1,48 @@
 {
   "hot": [
     {
-      "title": "Anneal – 用 Lean 4 对 Rust 程序做形式化验证",
-      "url": "https://github.com/google/anneal",
-      "why": "Google 出手把 Lean 4 接到 Rust 上，想写可信代码的人该看看这条路走不走得通。"
+      "title": "互联网需要新锁，别让 NSA 来选",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "why": "后量子加密标准谁来定，直接决定你未来十年的通信安全"
     },
     {
-      "title": "Nano Banana 3 发布",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "why": "Google 图像模型新版本，HN 近千分，值得亲手试一下它比上一代强在哪。"
+      "title": "在 Android 上把 iOS 27 当 App 跑",
+      "url": "https://github.com/tiann/iDroid",
+      "why": "跨系统兼容的硬核折腾，看它怎么绕开沙箱限制"
     },
     {
-      "title": "Chrome 配置签名从 P-256 换成 MLDSA+P-256 混合后量子方案",
-      "url": "https://twitter.com/paulmillr/status/2129049156719427881",
-      "why": "后量子迁移真落地了，看浏览器怎么在兼容与安全之间做取舍。"
+      "title": "Meta 通用脑模型：一个编码器接五种脑机设备",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "why": "脑机接口走向通用底座，代码和 11 万小时数据都开源"
     }
   ],
   "growth": [
     {
-      "title": "The Intel 8087 chip: logarithm algorithms",
-      "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
-      "why": "拆解老芯片怎么用微码算对数，读完你对浮点和查表会有实感。"
+      "title": "一日一技｜借 ESP8266 实现 NAS 远程开机",
+      "url": "https://sspai.com/post/117393",
+      "why": "Cloudflare Worker 加一块十块钱的板子，完整可复现的自动化小项目"
     },
     {
-      "title": "Windows Subsystem for macOS",
-      "url": "https://github.com/mxhm11cr/WSM",
-      "why": "一个人硬啃跨系统兼容层的源码，是练系统编程手感的好素材。"
+      "title": "科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI",
+      "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html",
+      "why": "一线从业者对 AI 的真实判断，比空谈趋势更有参考价值"
     }
   ],
-  "closing": "今天挑的都是能动手验证的硬东西：形式化验证、后量子签名、老芯片算法，比刷新闻值。",
-  "date": "2026-12-09",
-  "generated_at": "2026-12-09T15:01:38+08:00",
+  "closing": "今天挑的都是能动手验证或改变判断的东西，别只收藏。",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T18:42:39+08:00",
   "weather": {
     "city": "嘉定区",
     "region": "上海市, 中国",
-    "desc": "小毛毛雨",
+    "desc": "大毛毛雨",
     "tmax": 9,
-    "tmin": 7,
-    "rain": 81
+    "tmin": 4,
+    "rain": 96
   },
   "image": {
-    "title": "历史的金色光芒",
-    "copyright": "阿波罗神庙，锡德古城，安塔利亚，土耳其 (© ozgurdonmaz/Getty Images)",
-    "url": "https://www.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+    "title": "荒野的呼吸",
+    "copyright": "黎明时分的黇鹿，柴郡，英格兰 (© Ben Hall/Nature Picture Library)",
+    "url": "https://www.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
     "page": "https://www.bing.com"
   }
 }

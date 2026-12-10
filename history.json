@@ -2,54 +2,6 @@
   {
     "hot": [
       {
-        "title": "KetchUp：用 Rust 和 WebGPU 打造的开源 SketchUp 替代品",
-        "url": "https://ketchup3d.github.io/app/",
-        "why": "浏览器里跑 3D 建模，Rust+WebGPU 技术栈值得拆开看"
-      },
-      {
-        "title": "Dux：免费开源的 Wayland 桌面 shell，自带文件管理器与主题系统",
-        "url": "https://duxlabs.dev/",
-        "why": "想折腾 Linux 桌面又嫌 GNOME 太重，这是新选项"
-      },
-      {
-        "title": "Herb Sutter：当语言创造者与语言所有者强烈分歧 [PDF]",
-        "url": "https://isocpp.org/files/papers/P4454R0.pdf",
-        "why": "C++ 治理之争的一手材料，比二手评论靠谱"
-      }
-    ],
-    "growth": [
-      {
-        "title": "当你扒开国产软件代码，就会发现人性难以想象",
-        "url": "https://b23.tv/BV1x1WE6ZE4G",
-        "why": "跟着看真实代码里的坑，比读十条编程规范有用"
-      },
-      {
-        "title": "苹果产品那些不够颠覆，却值得被学习的细节",
-        "url": "https://sspai.com/post/118114",
-        "why": "拆解具体交互取舍，练产品审美的可验证样本"
-      }
-    ],
-    "closing": "今天挑的是能动手拆的技术与能对照练的细节，其余略过。",
-    "date": "2026-11-09",
-    "generated_at": "2026-11-09T09:53:10+08:00",
-    "weather": {
-      "city": "嘉定区",
-      "region": "上海市, 中国",
-      "desc": "小毛毛雨",
-      "tmax": 15,
-      "tmin": 8,
-      "rain": 69
-    },
-    "image": {
-      "title": "艺术与韵律交汇之地",
-      "copyright": "特里亚纳历史街区，塞维利亚，西班牙 (© Andrzej Rostek/Getty Images)",
-      "url": "https://www.bing.com/th?id=OHR.TrianaSpain_ZH-CN6329291776_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "page": "https://www.bing.com"
-    }
-  },
-  {
-    "hot": [
-      {
         "title": "Anthropic 发布 Claude Fable 5.2 与 Mythos 5.2",
         "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
         "why": "模型版本号跳跃，值得看官方说明改了什么、影响哪些用法"
@@ -1420,6 +1372,54 @@
       "title": "历史的金色光芒",
       "copyright": "阿波罗神庙，锡德古城，安塔利亚，土耳其 (© ozgurdonmaz/Getty Images)",
       "url": "https://www.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "page": "https://www.bing.com"
+    }
+  },
+  {
+    "hot": [
+      {
+        "title": "互联网需要新锁，别让 NSA 来选",
+        "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+        "why": "后量子加密标准谁来定，直接决定你未来十年的通信安全"
+      },
+      {
+        "title": "在 Android 上把 iOS 27 当 App 跑",
+        "url": "https://github.com/tiann/iDroid",
+        "why": "跨系统兼容的硬核折腾，看它怎么绕开沙箱限制"
+      },
+      {
+        "title": "Meta 通用脑模型：一个编码器接五种脑机设备",
+        "url": "https://github.com/facebookresearch/universal-brain",
+        "why": "脑机接口走向通用底座，代码和 11 万小时数据都开源"
+      }
+    ],
+    "growth": [
+      {
+        "title": "一日一技｜借 ESP8266 实现 NAS 远程开机",
+        "url": "https://sspai.com/post/117393",
+        "why": "Cloudflare Worker 加一块十块钱的板子，完整可复现的自动化小项目"
+      },
+      {
+        "title": "科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI",
+        "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html",
+        "why": "一线从业者对 AI 的真实判断，比空谈趋势更有参考价值"
+      }
+    ],
+    "closing": "今天挑的都是能动手验证或改变判断的东西，别只收藏。",
+    "date": "2026-12-10",
+    "generated_at": "2026-12-10T18:42:39+08:00",
+    "weather": {
+      "city": "嘉定区",
+      "region": "上海市, 中国",
+      "desc": "大毛毛雨",
+      "tmax": 9,
+      "tmin": 4,
+      "rain": 96
+    },
+    "image": {
+      "title": "荒野的呼吸",
+      "copyright": "黎明时分的黇鹿，柴郡，英格兰 (© Ben Hall/Nature Picture Library)",
+      "url": "https://www.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "page": "https://www.bing.com"
     }
   }
