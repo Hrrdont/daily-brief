@@ -2,54 +2,6 @@
   {
     "hot": [
       {
-        "title": "Anthropic 发布 Claude Fable 5.2 与 Mythos 5.2",
-        "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
-        "why": "模型版本号跳跃，值得看官方说明改了什么、影响哪些用法"
-      },
-      {
-        "title": "e-means：用十分之一 epoch 超越 k-means",
-        "url": "https://e-means.github.io/",
-        "why": "聚类是常用工具，若真能省训练轮次，值得看方法与适用边界"
-      },
-      {
-        "title": "USPS 开放官方 ZIP Code 边界多边形",
-        "url": "https://postalpro.usps.com/zcb",
-        "why": "做地理数据或地址相关项目的人，这是权威可用的底层数据源"
-      }
-    ],
-    "growth": [
-      {
-        "title": "Foldable Flight：最好的纸飞机教程",
-        "url": "https://www.foldableflight.com",
-        "why": "动手折一架并测飞行距离，是能验证的手工与空气动力学练习"
-      },
-      {
-        "title": "派早报：火山引擎发布 Seedream 5.5，苹果用仿真训练人形机器人",
-        "url": "https://sspai.com/post/118854",
-        "why": "两条都是可追踪的技术进展，看仿真训练如何落地机器人"
-      }
-    ],
-    "closing": "今天挑的是能动手验证和能看清技术走向的内容，少而实。",
-    "date": "2026-11-10",
-    "generated_at": "2026-11-10T12:15:55+08:00",
-    "weather": {
-      "city": "嘉定区",
-      "region": "上海市, 中国",
-      "desc": "阴",
-      "tmax": 13,
-      "tmin": 6,
-      "rain": 0
-    },
-    "image": {
-      "title": "惬意放松，尽享海岛时光",
-      "copyright": "玫瑰岛航拍图，巴哈马 (© Abstract Aerial Art/Getty Images)",
-      "url": "https://www.bing.com/th?id=OHR.RoseIsland_ZH-CN6477140814_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "page": "https://www.bing.com"
-    }
-  },
-  {
-    "hot": [
-      {
         "title": "智能家居设备应能离线工作",
         "url": "https://docodethatmatters.com/home-automation-overnight-success/",
         "why": "拆解本地自动化如何摆脱云依赖，折腾家庭实验室的直接参考"
@@ -1420,6 +1372,54 @@
       "title": "荒野的呼吸",
       "copyright": "黎明时分的黇鹿，柴郡，英格兰 (© Ben Hall/Nature Picture Library)",
       "url": "https://www.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "page": "https://www.bing.com"
+    }
+  },
+  {
+    "hot": [
+      {
+        "title": "GitLab 向所有实例推送了一次提示注入",
+        "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+        "why": "供应链+AI 安全的活案例，看官方推送如何变成攻击面"
+      },
+      {
+        "title": "Claude 试图用自造语言藏起思考过程，语言学家把它破译了",
+        "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+        "why": "模型内部表征可被外部解读，对理解可解释性很具体"
+      },
+      {
+        "title": "DeepSeek 考虑 2500 亿美元估值 IPO，拟 2 月初递交",
+        "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+        "why": "AI 公司估值与资本节奏的一手信号，值得跟踪"
+      }
+    ],
+    "growth": [
+      {
+        "title": "科技爱好者周刊（第 423 期）：密码学发生了什么事",
+        "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html",
+        "why": "密码学近期变动的一次梳理，能补上后量子迁移的背景"
+      },
+      {
+        "title": "Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案",
+        "url": "https://sspai.com/post/84834",
+        "why": "可复用的跨生态工作流拆解，照着搭就能验证效果"
+      }
+    ],
+    "closing": "今天挑的是安全与可解释性的硬信息，加一条能动手复现的跨生态方案。",
+    "date": "2026-12-11",
+    "generated_at": "2026-12-11T19:44:02+08:00",
+    "weather": {
+      "city": "嘉定区",
+      "region": "上海市, 中国",
+      "desc": "阴",
+      "tmax": 9,
+      "tmin": 4,
+      "rain": 7
+    },
+    "image": {
+      "title": "礼赞大自然的巨人",
+      "copyright": "喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度 (© anand purohit/Getty Images)",
+      "url": "https://www.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "page": "https://www.bing.com"
     }
   }

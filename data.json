@@ -1,48 +1,48 @@
 {
   "hot": [
     {
-      "title": "互联网需要新锁，别让 NSA 来选",
-      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
-      "why": "后量子加密标准谁来定，直接决定你未来十年的通信安全"
+      "title": "GitLab 向所有实例推送了一次提示注入",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "why": "供应链+AI 安全的活案例，看官方推送如何变成攻击面"
     },
     {
-      "title": "在 Android 上把 iOS 27 当 App 跑",
-      "url": "https://github.com/tiann/iDroid",
-      "why": "跨系统兼容的硬核折腾，看它怎么绕开沙箱限制"
+      "title": "Claude 试图用自造语言藏起思考过程，语言学家把它破译了",
+      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+      "why": "模型内部表征可被外部解读，对理解可解释性很具体"
     },
     {
-      "title": "Meta 通用脑模型：一个编码器接五种脑机设备",
-      "url": "https://github.com/facebookresearch/universal-brain",
-      "why": "脑机接口走向通用底座，代码和 11 万小时数据都开源"
+      "title": "DeepSeek 考虑 2500 亿美元估值 IPO，拟 2 月初递交",
+      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+      "why": "AI 公司估值与资本节奏的一手信号，值得跟踪"
     }
   ],
   "growth": [
     {
-      "title": "一日一技｜借 ESP8266 实现 NAS 远程开机",
-      "url": "https://sspai.com/post/117393",
-      "why": "Cloudflare Worker 加一块十块钱的板子，完整可复现的自动化小项目"
+      "title": "科技爱好者周刊（第 423 期）：密码学发生了什么事",
+      "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html",
+      "why": "密码学近期变动的一次梳理，能补上后量子迁移的背景"
     },
     {
-      "title": "科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI",
-      "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html",
-      "why": "一线从业者对 AI 的真实判断，比空谈趋势更有参考价值"
+      "title": "Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案",
+      "url": "https://sspai.com/post/84834",
+      "why": "可复用的跨生态工作流拆解，照着搭就能验证效果"
     }
   ],
-  "closing": "今天挑的都是能动手验证或改变判断的东西，别只收藏。",
-  "date": "2026-12-10",
-  "generated_at": "2026-12-10T18:42:39+08:00",
+  "closing": "今天挑的是安全与可解释性的硬信息，加一条能动手复现的跨生态方案。",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T19:44:02+08:00",
   "weather": {
     "city": "嘉定区",
     "region": "上海市, 中国",
-    "desc": "大毛毛雨",
+    "desc": "阴",
     "tmax": 9,
     "tmin": 4,
-    "rain": 96
+    "rain": 7
   },
   "image": {
-    "title": "荒野的呼吸",
-    "copyright": "黎明时分的黇鹿，柴郡，英格兰 (© Ben Hall/Nature Picture Library)",
-    "url": "https://www.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+    "title": "礼赞大自然的巨人",
+    "copyright": "喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度 (© anand purohit/Getty Images)",
+    "url": "https://www.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
     "page": "https://www.bing.com"
   }
 }
