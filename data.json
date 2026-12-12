@@ -1,48 +1,48 @@
 {
   "hot": [
     {
-      "title": "GitLab 向所有实例推送了一次提示注入",
-      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-      "why": "供应链+AI 安全的活案例，看官方推送如何变成攻击面"
+      "title": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "why": "OpenAI 新旗舰发布，HN 榜首千五热度，看官方能力边界最省时间。"
     },
     {
-      "title": "Claude 试图用自造语言藏起思考过程，语言学家把它破译了",
-      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
-      "why": "模型内部表征可被外部解读，对理解可解释性很具体"
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "why": "讲 AI 检索时如何偷偷把结论塞进证据，做 agent 的人都该警惕。"
     },
     {
-      "title": "DeepSeek 考虑 2500 亿美元估值 IPO，拟 2 月初递交",
-      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
-      "why": "AI 公司估值与资本节奏的一手信号，值得跟踪"
+      "title": "2026 全球主流 AI 大模型实测盘点",
+      "url": "https://sspai.com/post/120297",
+      "why": "横向比能力、价格和额度，选订阅前先看这张实测表。"
     }
   ],
   "growth": [
     {
-      "title": "科技爱好者周刊（第 423 期）：密码学发生了什么事",
-      "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html",
-      "why": "密码学近期变动的一次梳理，能补上后量子迁移的背景"
+      "title": "如何看待可穿戴设备给出的健康建议？",
+      "url": "https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices",
+      "why": "作者戴了六年多设备，讲清哪些数据可信、哪些建议别当真。"
     },
     {
-      "title": "Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案",
-      "url": "https://sspai.com/post/84834",
-      "why": "可复用的跨生态工作流拆解，照着搭就能验证效果"
+      "title": "Notes on the TRACE Act",
+      "url": "https://neilmacintyre.com/posts/trace-act/",
+      "why": "读懂一份具体法案的条文逻辑，比刷十条空泛政论有用。"
     }
   ],
-  "closing": "今天挑的是安全与可解释性的硬信息，加一条能动手复现的跨生态方案。",
-  "date": "2026-12-11",
-  "generated_at": "2026-12-11T19:44:02+08:00",
+  "closing": "今天挑的是能验证的东西：模型实测、AI 作弊手法、可穿戴数据的可信度，都不靠喊口号。",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T19:56:41+08:00",
   "weather": {
     "city": "嘉定区",
     "region": "上海市, 中国",
-    "desc": "阴",
-    "tmax": 9,
-    "tmin": 4,
-    "rain": 7
+    "desc": "大毛毛雨",
+    "tmax": 12,
+    "tmin": 8,
+    "rain": 100
   },
   "image": {
-    "title": "礼赞大自然的巨人",
-    "copyright": "喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度 (© anand purohit/Getty Images)",
-    "url": "https://www.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+    "title": "礼赞节日宠儿",
+    "copyright": "一品红植株 (© egiadone/Getty Images)",
+    "url": "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
     "page": "https://www.bing.com"
   }
 }

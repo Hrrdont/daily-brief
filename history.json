@@ -2,54 +2,6 @@
   {
     "hot": [
       {
-        "title": "智能家居设备应能离线工作",
-        "url": "https://docodethatmatters.com/home-automation-overnight-success/",
-        "why": "拆解本地自动化如何摆脱云依赖，折腾家庭实验室的直接参考"
-      },
-      {
-        "title": "陶哲轩：六项数学基本功",
-        "url": "https://teorth.github.io/tao-web/six-math-essentials.html",
-        "why": "大师亲自划重点，比刷题更能校准该练什么"
-      },
-      {
-        "title": ".name 域名被祖父条款保留",
-        "url": "https://neil.fraser.name/news/2026/11/10/",
-        "why": "冷门域名历史与规则漏洞，玩域名和协议的人会喜欢"
-      }
-    ],
-    "growth": [
-      {
-        "title": "科技爱好者周刊 417 期：不要让 AI 代表你",
-        "url": "http://www.ruanyifeng.com/blog/2026/10/weekly-issue-417.html",
-        "why": "给 AI 代写划边界，可对照自己哪些输出该亲手做"
-      },
-      {
-        "title": "社区速递 165：透明工牌与十月购物清单",
-        "url": "https://sspai.com/post/118861",
-        "why": "真实使用清单，能抄到具体的工具与消费决策"
-      }
-    ],
-    "closing": "今天值得花时间的是：把自动化握在自己手里，把表达留给自己。",
-    "date": "2026-11-11",
-    "generated_at": "2026-11-11T10:08:52+08:00",
-    "weather": {
-      "city": "嘉定区",
-      "region": "上海市, 中国",
-      "desc": "阴",
-      "tmax": 17,
-      "tmin": 5,
-      "rain": 0
-    },
-    "image": {
-      "title": "奇妙纷呈的森林",
-      "copyright": "大西洋森林，巴西 (© FG Trade/Getty Images)",
-      "url": "https://www.bing.com/th?id=OHR.Atlantica_ZH-CN6593995386_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "page": "https://www.bing.com"
-    }
-  },
-  {
-    "hot": [
-      {
         "title": "93% 的颜料泼溅图案都是合法的 Perl 程序",
         "url": "https://www.mcmillen.dev/sigbovik/",
         "why": "把随机泼墨当成代码来解析，看完你会重新理解什么叫语言的容错性。"
@@ -1420,6 +1372,54 @@
       "title": "礼赞大自然的巨人",
       "copyright": "喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度 (© anand purohit/Getty Images)",
       "url": "https://www.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "page": "https://www.bing.com"
+    }
+  },
+  {
+    "hot": [
+      {
+        "title": "GPT-6.3 Astra",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "why": "OpenAI 新旗舰发布，HN 榜首千五热度，看官方能力边界最省时间。"
+      },
+      {
+        "title": "Search smuggling: AI rigs its research to prove its point",
+        "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+        "why": "讲 AI 检索时如何偷偷把结论塞进证据，做 agent 的人都该警惕。"
+      },
+      {
+        "title": "2026 全球主流 AI 大模型实测盘点",
+        "url": "https://sspai.com/post/120297",
+        "why": "横向比能力、价格和额度，选订阅前先看这张实测表。"
+      }
+    ],
+    "growth": [
+      {
+        "title": "如何看待可穿戴设备给出的健康建议？",
+        "url": "https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices",
+        "why": "作者戴了六年多设备，讲清哪些数据可信、哪些建议别当真。"
+      },
+      {
+        "title": "Notes on the TRACE Act",
+        "url": "https://neilmacintyre.com/posts/trace-act/",
+        "why": "读懂一份具体法案的条文逻辑，比刷十条空泛政论有用。"
+      }
+    ],
+    "closing": "今天挑的是能验证的东西：模型实测、AI 作弊手法、可穿戴数据的可信度，都不靠喊口号。",
+    "date": "2026-12-12",
+    "generated_at": "2026-12-12T19:56:41+08:00",
+    "weather": {
+      "city": "嘉定区",
+      "region": "上海市, 中国",
+      "desc": "大毛毛雨",
+      "tmax": 12,
+      "tmin": 8,
+      "rain": 100
+    },
+    "image": {
+      "title": "礼赞节日宠儿",
+      "copyright": "一品红植株 (© egiadone/Getty Images)",
+      "url": "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "page": "https://www.bing.com"
     }
   }
