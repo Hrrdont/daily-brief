@@ -1,48 +1,48 @@
 {
   "hot": [
     {
-      "title": "GPT-6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "why": "OpenAI 新旗舰发布，HN 榜首千五热度，看官方能力边界最省时间。"
+      "title": "编译期检查的内存安全 C/C++",
+      "url": "https://safe-c-project.github.io/",
+      "why": "想在 C++ 里要内存安全又不想换语言，这是条现实路线"
     },
     {
-      "title": "Search smuggling: AI rigs its research to prove its point",
-      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-      "why": "讲 AI 检索时如何偷偷把结论塞进证据，做 agent 的人都该警惕。"
+      "title": "我在阿尔茨海默论文里发现了重复使用的图片",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "why": "一个人靠图像比对查论文造假，方法可复用，结论够硬"
     },
     {
-      "title": "2026 全球主流 AI 大模型实测盘点",
-      "url": "https://sspai.com/post/120297",
-      "why": "横向比能力、价格和额度，选订阅前先看这张实测表。"
+      "title": "扩展黎曼猜想",
+      "url": "https://math.mit.edu/~drew/erh/",
+      "why": "黎曼猜想的推广形式，有计算验证和数据，不是空谈"
     }
   ],
   "growth": [
     {
-      "title": "如何看待可穿戴设备给出的健康建议？",
-      "url": "https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices",
-      "why": "作者戴了六年多设备，讲清哪些数据可信、哪些建议别当真。"
+      "title": "我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告",
+      "url": "https://sspai.com/post/118271",
+      "why": "把“买了却不算拥有”讲成可核对的观察，帮你识别固件锁定"
     },
     {
-      "title": "Notes on the TRACE Act",
-      "url": "https://neilmacintyre.com/posts/trace-act/",
-      "why": "读懂一份具体法案的条文逻辑，比刷十条空泛政论有用。"
+      "title": "编译期检查的内存安全 C/C++",
+      "url": "https://safe-c-project.github.io/",
+      "why": "动手验证编译期约束能挡多少漏洞，比读安全宣言有用"
     }
   ],
-  "closing": "今天挑的是能验证的东西：模型实测、AI 作弊手法、可穿戴数据的可信度，都不靠喊口号。",
-  "date": "2026-12-12",
-  "generated_at": "2026-12-12T19:56:41+08:00",
+  "closing": "今天值得花时间的是能自己跑一遍、查一遍的东西：编译期安全、论文图像比对、以及你手上那台设备到底归谁。",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T17:44:55+08:00",
   "weather": {
     "city": "嘉定区",
     "region": "上海市, 中国",
-    "desc": "大毛毛雨",
+    "desc": "中雨",
     "tmax": 12,
-    "tmin": 8,
+    "tmin": 9,
     "rain": 100
   },
   "image": {
-    "title": "礼赞节日宠儿",
-    "copyright": "一品红植株 (© egiadone/Getty Images)",
-    "url": "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+    "title": "身形虽小，强健坚韧",
+    "copyright": "夕阳下的冰岛马 (© Jude Limage/Getty Images)",
+    "url": "https://www.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
     "page": "https://www.bing.com"
   }
 }

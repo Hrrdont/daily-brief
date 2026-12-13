@@ -2,54 +2,6 @@
   {
     "hot": [
       {
-        "title": "93% 的颜料泼溅图案都是合法的 Perl 程序",
-        "url": "https://www.mcmillen.dev/sigbovik/",
-        "why": "把随机泼墨当成代码来解析，看完你会重新理解什么叫语言的容错性。"
-      },
-      {
-        "title": "Tim Peters 去世",
-        "url": "https://discuss.python.org/t/in-memoriam-tim-peters-1952-2026/110028",
-        "why": "他写的 Timsort 和 Python 之禅，今天还在你每天运行的代码里。"
-      },
-      {
-        "title": "AWS emulator：本地模拟 AWS 的开源项目",
-        "url": "https://github.com/aws/aws-emulator",
-        "why": "想在本地跑通云服务逻辑又不想烧钱，这类工具值得先看一眼。"
-      }
-    ],
-    "growth": [
-      {
-        "title": "Lock Your GitHub Actions",
-        "url": "https://hugovk.dev/blog/2026/lock-github-actions/",
-        "why": "供应链攻击最常见的入口就是没锁版本的 action，十分钟能改完。"
-      },
-      {
-        "title": "科技爱好者周刊 418 期：如果科技停止在 21 世纪初",
-        "url": "http://www.ruanyifeng.com/blog/2026/11/weekly-issue-418.html",
-        "why": "一个反事实推演，帮你判断哪些技术是真拐点、哪些只是惯性。"
-      }
-    ],
-    "closing": "今天值得花时间的是：理解一门语言的荒诞边界，也顺手把自己的 CI 锁好。",
-    "date": "2026-11-12",
-    "generated_at": "2026-11-12T11:17:45+08:00",
-    "weather": {
-      "city": "嘉定区",
-      "region": "上海市, 中国",
-      "desc": "毛毛雨",
-      "tmax": 18,
-      "tmin": 12,
-      "rain": 97
-    },
-    "image": {
-      "title": "没有建筑师的建筑杰作",
-      "copyright": "北窗，拱门国家公园，莫阿布，犹他州，美国 (© lightphoto/Getty Images)",
-      "url": "https://www.bing.com/th?id=OHR.NorthWindow_ZH-CN6734579353_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "page": "https://www.bing.com"
-    }
-  },
-  {
-    "hot": [
-      {
         "title": "黄仁勋辞去英伟达总裁、CEO及董事职务，CFO Colette Kress 任临时CEO",
         "url": "https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f",
         "why": "全球最重要芯片公司的权力交接，影响AI算力供给与行业走向"
@@ -1420,6 +1372,54 @@
       "title": "礼赞节日宠儿",
       "copyright": "一品红植株 (© egiadone/Getty Images)",
       "url": "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "page": "https://www.bing.com"
+    }
+  },
+  {
+    "hot": [
+      {
+        "title": "编译期检查的内存安全 C/C++",
+        "url": "https://safe-c-project.github.io/",
+        "why": "想在 C++ 里要内存安全又不想换语言，这是条现实路线"
+      },
+      {
+        "title": "我在阿尔茨海默论文里发现了重复使用的图片",
+        "url": "https://science.caseyhandmer.com/alzheimers/",
+        "why": "一个人靠图像比对查论文造假，方法可复用，结论够硬"
+      },
+      {
+        "title": "扩展黎曼猜想",
+        "url": "https://math.mit.edu/~drew/erh/",
+        "why": "黎曼猜想的推广形式，有计算验证和数据，不是空谈"
+      }
+    ],
+    "growth": [
+      {
+        "title": "我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告",
+        "url": "https://sspai.com/post/118271",
+        "why": "把“买了却不算拥有”讲成可核对的观察，帮你识别固件锁定"
+      },
+      {
+        "title": "编译期检查的内存安全 C/C++",
+        "url": "https://safe-c-project.github.io/",
+        "why": "动手验证编译期约束能挡多少漏洞，比读安全宣言有用"
+      }
+    ],
+    "closing": "今天值得花时间的是能自己跑一遍、查一遍的东西：编译期安全、论文图像比对、以及你手上那台设备到底归谁。",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-13T17:44:55+08:00",
+    "weather": {
+      "city": "嘉定区",
+      "region": "上海市, 中国",
+      "desc": "中雨",
+      "tmax": 12,
+      "tmin": 9,
+      "rain": 100
+    },
+    "image": {
+      "title": "身形虽小，强健坚韧",
+      "copyright": "夕阳下的冰岛马 (© Jude Limage/Getty Images)",
+      "url": "https://www.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "page": "https://www.bing.com"
     }
   }
