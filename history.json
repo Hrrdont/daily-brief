@@ -2,47 +2,6 @@
   {
     "hot": [
       {
-        "title": "黄仁勋辞去英伟达总裁、CEO及董事职务，CFO Colette Kress 任临时CEO",
-        "url": "https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f",
-        "why": "全球最重要芯片公司的权力交接，影响AI算力供给与行业走向"
-      },
-      {
-        "title": "Rust 1.100 发布",
-        "url": "https://blog.rust-lang.org/2026/11/12/Rust-1.100.0/",
-        "why": "百版里程碑，想跟进系统编程语言演进看官方发布说明最准"
-      },
-      {
-        "title": "Show HN：300 美元的绣花机要订阅才能用，作者自己写了个开源 App",
-        "url": "https://github.com/simpsoka/zigzag",
-        "why": "硬件被订阅制锁死的典型反制案例，可复用的逆向与替代思路"
-      }
-    ],
-    "growth": [
-      {
-        "title": "BMI 误判数百万人肥胖：84 万人数据研究",
-        "url": "https://www.solidot.org/story?sid=85871",
-        "why": "教你用可验证的数据质疑一个被当成常识的指标，而非听鸡汤"
-      },
-      {
-        "title": "科技爱好者周刊 419 期：机房来了，写字楼走了",
-        "url": "http://www.ruanyifeng.com/blog/2026/11/weekly-issue-419.html",
-        "why": "一周技术与社会观察合集，适合低成本扫盲并挑出深读线索"
-      }
-    ],
-    "closing": "今天真正的信号是英伟达换帅与 Rust 百版，其余时间留给能动手验证的东西。",
-    "date": "2026-11-13",
-    "generated_at": "2026-11-13T10:51:01+08:00",
-    "weather": null,
-    "image": {
-      "title": "冰下秘境",
-      "copyright": "亚伯拉罕湖，艾伯塔省，加拿大 (© Guang Cao/Getty Images)",
-      "url": "https://www.bing.com/th?id=OHR.AbrahamCanada_ZH-CN0344365912_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "page": "https://www.bing.com"
-    }
-  },
-  {
-    "hot": [
-      {
         "title": "FAA 发布全国航班停飞令，随后解除",
         "url": "https://www.nbcnews.com/news/us-news/faa-orders-nationwide-ground-stop-departing-flights-reasons-safety-rcna609247",
         "why": "美国全国航班一度停飞，是罕见的航空系统级事件，值得了解原因"
@@ -1420,6 +1379,54 @@
       "title": "身形虽小，强健坚韧",
       "copyright": "夕阳下的冰岛马 (© Jude Limage/Getty Images)",
       "url": "https://www.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "page": "https://www.bing.com"
+    }
+  },
+  {
+    "hot": [
+      {
+        "title": "Linux for M4 Macs with Vulkan 1.4；M5 发布在即；Gravity Linux 发布",
+        "url": "https://gravitylinux.org/blog/m4-release/",
+        "why": "苹果芯片上跑原生 Linux 加 Vulkan，折腾硬件的人值得看"
+      },
+      {
+        "title": "法国计划新建 14 座核反应堆",
+        "url": "https://www.solidot.org/story?sid=86160",
+        "why": "AI 用电压力下核能复兴的真实样本，能源与算力绑在一起看"
+      },
+      {
+        "title": "调查显示 92% 的 Web 开发者使用 AI",
+        "url": "https://www.solidot.org/story?sid=86159",
+        "why": "小样本但方向明确，看同行怎么把 AI 塞进日常流程"
+      }
+    ],
+    "growth": [
+      {
+        "title": "I'm leaving Canonical and planning to support open source software in Namibia",
+        "url": "https://vurt.org/articles/leaving-canonical/",
+        "why": "一个人把开源技能搬到冷门地方的真实选择，可参照的路径"
+      },
+      {
+        "title": "Ask HN: What are you working on? (December 2026)",
+        "url": "https://news.ycombinator.com/item?id=50880426",
+        "why": "看别人手上在做什么，比读方法论更能校准自己的项目"
+      }
+    ],
+    "closing": "今天值得看的是苹果芯片上的 Linux、AI 带来的电力现实，以及一个把开源带到纳米比亚的个人选择。",
+    "date": "2026-12-14",
+    "generated_at": "2026-12-14T18:09:05+08:00",
+    "weather": {
+      "city": "嘉定区",
+      "region": "上海市, 中国",
+      "desc": "毛毛雨",
+      "tmax": 9,
+      "tmin": 4,
+      "rain": 100
+    },
+    "image": {
+      "title": "观鸟爱好者，集合！",
+      "copyright": "暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国 (© Marie Read/Minden Pictures)",
+      "url": "https://www.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "page": "https://www.bing.com"
     }
   }
