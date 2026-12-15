@@ -1,48 +1,48 @@
 {
   "hot": [
     {
-      "title": "Linux for M4 Macs with Vulkan 1.4；M5 发布在即；Gravity Linux 发布",
-      "url": "https://gravitylinux.org/blog/m4-release/",
-      "why": "苹果芯片上跑原生 Linux 加 Vulkan，折腾硬件的人值得看"
+      "title": "Principles of Loop Engineering",
+      "url": "https://jonathannen.com/principles-of-loop-engineering/",
+      "why": "讲怎么设计循环系统，对做自动化和agent的人有直接参考。"
     },
     {
-      "title": "法国计划新建 14 座核反应堆",
-      "url": "https://www.solidot.org/story?sid=86160",
-      "why": "AI 用电压力下核能复兴的真实样本，能源与算力绑在一起看"
+      "title": "Perplexity: The Browser in the Agent API",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+      "why": "agent调用浏览器的新接口，做AI工具链的可以看看。"
     },
     {
-      "title": "调查显示 92% 的 Web 开发者使用 AI",
-      "url": "https://www.solidot.org/story?sid=86159",
-      "why": "小样本但方向明确，看同行怎么把 AI 塞进日常流程"
+      "title": "具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性",
+      "url": "https://sspai.com/post/120587",
+      "why": "国行Apple智能终于落地，想了解实际功能边界的看这篇。"
     }
   ],
   "growth": [
     {
-      "title": "I'm leaving Canonical and planning to support open source software in Namibia",
-      "url": "https://vurt.org/articles/leaving-canonical/",
-      "why": "一个人把开源技能搬到冷门地方的真实选择，可参照的路径"
+      "title": "Polish Diacritics: How To?",
+      "url": "https://www.twardoch.com/download/polishhowto/index.html",
+      "why": "一份扎实的字符处理教程，适合练手文本编码这类基础功夫。"
     },
     {
-      "title": "Ask HN: What are you working on? (December 2026)",
-      "url": "https://news.ycombinator.com/item?id=50880426",
-      "why": "看别人手上在做什么，比读方法论更能校准自己的项目"
+      "title": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
+      "url": "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4",
+      "why": "一只鸟活了几十年还在飞，提醒你长期主义不是鸡汤。"
     }
   ],
-  "closing": "今天值得看的是苹果芯片上的 Linux、AI 带来的电力现实，以及一个把开源带到纳米比亚的个人选择。",
-  "date": "2026-12-14",
-  "generated_at": "2026-12-14T18:09:05+08:00",
+  "closing": "今天值得看的是循环工程和agent浏览器接口，其余按兴趣取用。",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T00:11:05+08:00",
   "weather": {
     "city": "嘉定区",
     "region": "上海市, 中国",
-    "desc": "毛毛雨",
-    "tmax": 9,
-    "tmin": 4,
+    "desc": "中雨",
+    "tmax": 5,
+    "tmin": 2,
     "rain": 100
   },
   "image": {
-    "title": "观鸟爱好者，集合！",
-    "copyright": "暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国 (© Marie Read/Minden Pictures)",
-    "url": "https://www.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+    "title": "白雪与山辉",
+    "copyright": "日出时的云杉林与群山，波克卢卡，斯洛文尼亚 (© 24K-Production/Alamy)",
+    "url": "https://www.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
     "page": "https://www.bing.com"
   }
 }
