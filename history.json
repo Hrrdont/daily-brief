@@ -1390,42 +1390,42 @@
   {
     "hot": [
       {
-        "title": "Principles of Loop Engineering",
-        "url": "https://jonathannen.com/principles-of-loop-engineering/",
-        "why": "讲怎么设计循环系统，对做自动化和agent的人有直接参考。"
+        "title": "研究人员在苹果无回应后公开 iOS 零日漏洞",
+        "url": "https://github.com/lostfnm/hotd0g",
+        "why": "iOS 零日公开，漏洞披露与厂商响应机制的典型样本。"
       },
       {
-        "title": "Perplexity: The Browser in the Agent API",
-        "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
-        "why": "agent调用浏览器的新接口，做AI工具链的可以看看。"
+        "title": "Rtings 发现电视固件提及自家名称，用于测试作弊",
+        "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+        "why": "评测机构被厂商针对性作弊，硬件评测可信度问题。"
       },
       {
-        "title": "具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性",
-        "url": "https://sspai.com/post/120587",
-        "why": "国行Apple智能终于落地，想了解实际功能边界的看这篇。"
+        "title": "OpenPilot 1.0 发布",
+        "url": "https://blog.comma.ai/openpilot1.0/",
+        "why": "开源辅助驾驶里程碑，硬件折腾与自动驾驶交叉点。"
       }
     ],
     "growth": [
       {
-        "title": "Polish Diacritics: How To?",
-        "url": "https://www.twardoch.com/download/polishhowto/index.html",
-        "why": "一份扎实的字符处理教程，适合练手文本编码这类基础功夫。"
+        "title": "科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI",
+        "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html",
+        "why": "一线 AI 从业者的真实视角，比行业预测更可验证。"
       },
       {
-        "title": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
-        "url": "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4",
-        "why": "一只鸟活了几十年还在飞，提醒你长期主义不是鸡汤。"
+        "title": "有关后量子加密，你值得了解的这些事",
+        "url": "https://sspai.com/prime/story/post-quantum-migration-under-the-hood",
+        "why": "从一次上网经历讲清后量子迁移，理解密码学现实变化。"
       }
     ],
-    "closing": "今天值得看的是循环工程和agent浏览器接口，其余按兴趣取用。",
+    "closing": "今天值得看的是漏洞披露、评测作弊和开源自动驾驶，成长部分选了两篇能落到具体认知的内容。",
     "date": "2026-12-16",
-    "generated_at": "2026-12-16T00:11:05+08:00",
+    "generated_at": "2026-12-16T17:56:40+08:00",
     "weather": {
       "city": "嘉定区",
       "region": "上海市, 中国",
-      "desc": "中雨",
-      "tmax": 5,
-      "tmin": 2,
+      "desc": "阵雪",
+      "tmax": 6,
+      "tmin": 1,
       "rain": 100
     },
     "image": {
