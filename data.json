@@ -1,48 +1,48 @@
 {
   "hot": [
     {
-      "title": "研究人员在苹果无回应后公开 iOS 零日漏洞",
-      "url": "https://github.com/lostfnm/hotd0g",
-      "why": "iOS 零日公开，漏洞披露与厂商响应机制的典型样本。"
+      "title": "Anna's Archive 走向终结",
+      "url": "https://annas-archive.gl/",
+      "why": "影子图书馆的存亡，关系到开放获取与版权博弈的下一站。"
     },
     {
-      "title": "Rtings 发现电视固件提及自家名称，用于测试作弊",
-      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-      "why": "评测机构被厂商针对性作弊，硬件评测可信度问题。"
+      "title": "从 v4.20 起所有 Linux 内核都存在的提权漏洞",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "why": "影响面横跨近十年内核，自托管服务器和嵌入式设备都该看。"
     },
     {
-      "title": "OpenPilot 1.0 发布",
-      "url": "https://blog.comma.ai/openpilot1.0/",
-      "why": "开源辅助驾驶里程碑，硬件折腾与自动驾驶交叉点。"
+      "title": "iOS 上点“不允许”仍被应用访问摄像头",
+      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+      "why": "权限弹窗不等于权限生效，这是对移动端隐私模型的直接打脸。"
     }
   ],
   "growth": [
     {
-      "title": "科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI",
-      "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html",
-      "why": "一线 AI 从业者的真实视角，比行业预测更可验证。"
+      "title": "Own Your Phone",
+      "url": "https://www.ownyourphone.org/",
+      "why": "把“设备归我”从口号变成可执行清单，适合周末动手试。"
     },
     {
-      "title": "有关后量子加密，你值得了解的这些事",
-      "url": "https://sspai.com/prime/story/post-quantum-migration-under-the-hood",
-      "why": "从一次上网经历讲清后量子迁移，理解密码学现实变化。"
+      "title": "派早报：Google 发布决策模型 Gemini Decision 2 等",
+      "url": "https://sspai.com/post/120876",
+      "why": "一次看清字节、微软、Google 同日模型动向，省去逐条刷。"
     }
   ],
-  "closing": "今天值得看的是漏洞披露、评测作弊和开源自动驾驶，成长部分选了两篇能落到具体认知的内容。",
-  "date": "2026-12-16",
-  "generated_at": "2026-12-16T17:56:40+08:00",
+  "closing": "今天最该花时间的不是新模型发布，而是那些让你重新检查“我以为已经安全”的东西。",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T10:43:19+08:00",
   "weather": {
     "city": "嘉定区",
     "region": "上海市, 中国",
-    "desc": "阵雪",
-    "tmax": 6,
+    "desc": "阴",
+    "tmax": 8,
     "tmin": 1,
-    "rain": 100
+    "rain": 49
   },
   "image": {
-    "title": "白雪与山辉",
-    "copyright": "日出时的云杉林与群山，波克卢卡，斯洛文尼亚 (© 24K-Production/Alamy)",
-    "url": "https://www.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+    "title": "沿途皆是风景",
+    "copyright": "第一只见川桥梁，福岛县，日本 (© iStock/Getty Images Plus)",
+    "url": "https://www.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
     "page": "https://www.bing.com"
   }
 }
