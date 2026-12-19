@@ -1,48 +1,48 @@
 {
   "hot": [
     {
-      "title": "Mistral 5 Nano and Flash",
-      "url": "https://mistral.ai/news/mistral-5/",
-      "why": "Mistral 新模型发布，HN 近千分，值得看小模型与 Flash 档位的定位和定价。"
+      "title": "Anthropic 验证过的 Rattle 解析器里，有三个 bug",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "why": "形式化验证也不等于没有 bug，值得看它怎么漏掉。"
     },
     {
-      "title": "Goodbye Electron: Native desktop and web on Rune",
-      "url": "https://opencode.ai/changelog/v2.6.0",
-      "why": "用 Rune 做原生桌面和 Web，替代 Electron 的路线，关注体积和性能取舍。"
+      "title": "Redis 确认 GitHub 被入侵：被盗账号撞上了签名密钥",
+      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "why": "供应链攻击的真实案例，签名密钥被拿走意味着什么。"
     },
     {
-      "title": "Keycloak authentication bypass/account takeover vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-      "why": "Keycloak 认证绕过可接管账号，用它的团队今天该查版本和缓解措施。"
+      "title": "CockroachDB 新版本将改为闭源",
+      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "why": "又一个开源数据库转向闭源，看它给出的理由站不站得住。"
     }
   ],
   "growth": [
     {
-      "title": "科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome",
-      "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html",
-      "why": "收藏夹式 Awesome 列表正在失效，可对照自己维护文档的方式做减法。"
+      "title": "具透 Plus：近期你可能感兴趣的小众硬件和外设",
+      "url": "https://sspai.com/prime/story/inside-release-notes-261218",
+      "why": "小屏手机和 Pebble 这类折腾，能给选设备提供具体参考。"
     },
     {
-      "title": "淘宝开店两年多，我开始用 AI 打理自己的生意",
-      "url": "https://sspai.com/post/120090",
-      "why": "夫妻兼职开店三年用 AI 处理经营琐事，有具体场景，不是空谈提效。"
+      "title": "科技爱好者周刊（第 423 期）：密码学发生了什么事",
+      "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html",
+      "why": "把近期密码学动态串成一条线，比零散刷新闻更有用。"
     }
   ],
-  "closing": "今天优先看 Mistral 新模型和 Keycloak 漏洞，顺手想想你的收藏夹和文档还值不值得留。",
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T09:40:31+08:00",
+  "closing": "今天最值得记住的是：验证过的代码也会错，签过名的包也会被换。",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T09:34:01+08:00",
   "weather": {
     "city": "嘉定区",
     "region": "上海市, 中国",
-    "desc": "小雨",
+    "desc": "大毛毛雨",
     "tmax": 7,
-    "tmin": 2,
+    "tmin": 4,
     "rain": 100
   },
   "image": {
-    "title": "灵感闪耀的光芒",
-    "copyright": "韦内雷港，拉斯佩齐亚，意大利 (© Sean Pavone/Getty Images)",
-    "url": "https://www.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+    "title": "黑白相映的冬天",
+    "copyright": "两只正在爬树的大熊猫，四川省，中国 (© Juan Carlos Munoz/Minden)",
+    "url": "https://www.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
     "page": "https://www.bing.com"
   }
 }

@@ -2,54 +2,6 @@
   {
     "hot": [
       {
-        "title": "卡内基梅隆大学把计算机课程免费搬上 YouTube",
-        "url": "https://www.cs.cmu.edu/learn/",
-        "why": "顶级 CS 课程零门槛，照着学比刷短视频强"
-      },
-      {
-        "title": "Windows 11 正在收集你使用哪些编码 Agent 和开发者工具的数据",
-        "url": "https://xusheng.dev/posts/windows-coding-agent-telemetry/",
-        "why": "开发者隐私边界又退一步，值得查查自己机器"
-      },
-      {
-        "title": "Optimizely 被入侵，向 Zoom、GitLab 等站点投放恶意代码",
-        "url": "https://blog.report-uri.com/worlds-largest-brands-infected-with-malware-via-optimizely/",
-        "why": "第三方脚本是供应链软肋，前端人该警惕"
-      }
-    ],
-    "growth": [
-      {
-        "title": "不把凭证交给编码 Agent 也能跑起来",
-        "url": "https://blog.antonio.cx/running-agents-with-lend",
-        "why": "给 Agent 授权前先看这套隔离思路，实用不空谈"
-      },
-      {
-        "title": "在国内折腾 Linux 打游戏的二三事",
-        "url": "https://sspai.com/post/118442",
-        "why": "真实踩坑记录，想脱离 Windows 的人可对照验证"
-      }
-    ],
-    "closing": "今天值得花时间的是：学一门免费硬课，顺手收紧自己的隐私和凭证边界。",
-    "date": "2026-11-17",
-    "generated_at": "2026-11-17T12:43:42+08:00",
-    "weather": {
-      "city": "嘉定区",
-      "region": "上海市, 中国",
-      "desc": "阴",
-      "tmax": 18,
-      "tmin": 13,
-      "rain": 22
-    },
-    "image": {
-      "title": "走进广阔的大自然",
-      "copyright": "雪松林步道，冰川国家公园，蒙大拿州，美国 (© DBushue Photography/Getty Images)",
-      "url": "https://www.bing.com/th?id=OHR.TrailCedars_ZH-CN2670680285_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "page": "https://www.bing.com"
-    }
-  },
-  {
-    "hot": [
-      {
         "title": "Java4Shell：OpenJDK 处理 Base64 时的 RCE 漏洞",
         "url": "https://calif.io/java4shell/",
         "why": "跑 Java 服务的今天先看，处理 Base64 就可能被打穿，影响面极大。"
@@ -1432,6 +1384,54 @@
       "title": "灵感闪耀的光芒",
       "copyright": "韦内雷港，拉斯佩齐亚，意大利 (© Sean Pavone/Getty Images)",
       "url": "https://www.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "page": "https://www.bing.com"
+    }
+  },
+  {
+    "hot": [
+      {
+        "title": "Anthropic 验证过的 Rattle 解析器里，有三个 bug",
+        "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+        "why": "形式化验证也不等于没有 bug，值得看它怎么漏掉。"
+      },
+      {
+        "title": "Redis 确认 GitHub 被入侵：被盗账号撞上了签名密钥",
+        "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+        "why": "供应链攻击的真实案例，签名密钥被拿走意味着什么。"
+      },
+      {
+        "title": "CockroachDB 新版本将改为闭源",
+        "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+        "why": "又一个开源数据库转向闭源，看它给出的理由站不站得住。"
+      }
+    ],
+    "growth": [
+      {
+        "title": "具透 Plus：近期你可能感兴趣的小众硬件和外设",
+        "url": "https://sspai.com/prime/story/inside-release-notes-261218",
+        "why": "小屏手机和 Pebble 这类折腾，能给选设备提供具体参考。"
+      },
+      {
+        "title": "科技爱好者周刊（第 423 期）：密码学发生了什么事",
+        "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html",
+        "why": "把近期密码学动态串成一条线，比零散刷新闻更有用。"
+      }
+    ],
+    "closing": "今天最值得记住的是：验证过的代码也会错，签过名的包也会被换。",
+    "date": "2026-12-19",
+    "generated_at": "2026-12-19T09:34:01+08:00",
+    "weather": {
+      "city": "嘉定区",
+      "region": "上海市, 中国",
+      "desc": "大毛毛雨",
+      "tmax": 7,
+      "tmin": 4,
+      "rain": 100
+    },
+    "image": {
+      "title": "黑白相映的冬天",
+      "copyright": "两只正在爬树的大熊猫，四川省，中国 (© Juan Carlos Munoz/Minden)",
+      "url": "https://www.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "page": "https://www.bing.com"
     }
   }
