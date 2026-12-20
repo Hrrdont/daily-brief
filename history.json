@@ -2,54 +2,6 @@
   {
     "hot": [
       {
-        "title": "Java4Shell：OpenJDK 处理 Base64 时的 RCE 漏洞",
-        "url": "https://calif.io/java4shell/",
-        "why": "跑 Java 服务的今天先看，处理 Base64 就可能被打穿，影响面极大。"
-      },
-      {
-        "title": "GPT-6.2 Astra 与 Sol 发布",
-        "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
-        "why": "新模型能力边界在哪，直接决定你手上 AI 工作流要不要重写。"
-      },
-      {
-        "title": "Quad9 退出法国：煤矿里的金丝雀",
-        "url": "https://blog.cloudflare.com/quad9-withdrawal-from-france/",
-        "why": "DNS 被政治干预的先例，关心网络自由与自建解析的人都该看。"
-      }
-    ],
-    "growth": [
-      {
-        "title": "小纸 Pico：4.7 英寸墨水屏开发板",
-        "url": "https://sspai.com/post/118975",
-        "why": "能自己改界面的墨水屏阅读器，硬件折腾和读书需求一次满足。"
-      },
-      {
-        "title": "科技爱好者周刊 418 期：如果科技停止在 21 世纪初",
-        "url": "http://www.ruanyifeng.com/blog/2026/11/weekly-issue-418.html",
-        "why": "换个假设看技术演进，帮你判断哪些进步其实是偶然。"
-      }
-    ],
-    "closing": "今天先补 Java 那个洞，再想想你的 AI 流程要不要跟着新模型改。",
-    "date": "2026-11-18",
-    "generated_at": "2026-11-18T11:48:38+08:00",
-    "weather": {
-      "city": "嘉定区",
-      "region": "上海市, 中国",
-      "desc": "毛毛雨",
-      "tmax": 15,
-      "tmin": 7,
-      "rain": 82
-    },
-    "image": {
-      "title": "从黄昏狩猎到黎明",
-      "copyright": "一对仓鸮 (© Zahoor Salmi/Getty Images)",
-      "url": "https://www.bing.com/th?id=OHR.BarnOwlsUnite_ZH-CN2930153291_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "page": "https://www.bing.com"
-    }
-  },
-  {
-    "hot": [
-      {
         "title": "Nginx 曝未认证远程代码执行漏洞",
         "url": "https://www.wiz.io/blog/nginx-http2-rce-vulnerabilities",
         "why": "跑 Nginx 的人今天就得看，HTTP/2 未认证 RCE 不是小事"
@@ -1432,6 +1384,54 @@
       "title": "黑白相映的冬天",
       "copyright": "两只正在爬树的大熊猫，四川省，中国 (© Juan Carlos Munoz/Minden)",
       "url": "https://www.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "page": "https://www.bing.com"
+    }
+  },
+  {
+    "hot": [
+      {
+        "title": "Don't pay Claude API rates",
+        "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+        "why": "教你绕过官方API高价，省下真金白银，开发者必看。"
+      },
+      {
+        "title": "What code looks like when you're blind",
+        "url": "https://quin.fyi/posts/what-code-looks-like.html",
+        "why": "从盲人视角看代码，刷新你对可访问性与编程工具的理解。"
+      },
+      {
+        "title": "City Wikis could make the internet kinda fun again",
+        "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+        "why": "城市维基的复兴点子，给厌倦算法推荐的人一点新希望。"
+      }
+    ],
+    "growth": [
+      {
+        "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+        "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+        "why": "真实案例：人体冬眠样状态持续30年，拓展对生理极限的认知。"
+      },
+      {
+        "title": "装了啥：少数派编辑部的年度应用",
+        "url": "https://sspai.com/prime/story/zhuanglesha-261219",
+        "why": "编辑们的年度应用清单，可验证的工具选择，不是空泛推荐。"
+      }
+    ],
+    "closing": "今天的信息密度不错：省钱技巧、盲人编程视角、城市维基复兴，外加一个真实生理奇例和一份工具清单，值得花时间。",
+    "date": "2026-12-20",
+    "generated_at": "2026-12-20T09:20:51+08:00",
+    "weather": {
+      "city": "嘉定区",
+      "region": "上海市, 中国",
+      "desc": "小雪",
+      "tmax": 6,
+      "tmin": -1,
+      "rain": 100
+    },
+    "image": {
+      "title": "温暖极夜",
+      "copyright": "哈姆诺伊上空的北极光，挪威 (© Piotr Krzeslak/Shutterstock)",
+      "url": "https://www.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "page": "https://www.bing.com"
     }
   }

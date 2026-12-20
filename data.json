@@ -1,48 +1,48 @@
 {
   "hot": [
     {
-      "title": "Anthropic 验证过的 Rattle 解析器里，有三个 bug",
-      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-      "why": "形式化验证也不等于没有 bug，值得看它怎么漏掉。"
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "why": "教你绕过官方API高价，省下真金白银，开发者必看。"
     },
     {
-      "title": "Redis 确认 GitHub 被入侵：被盗账号撞上了签名密钥",
-      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
-      "why": "供应链攻击的真实案例，签名密钥被拿走意味着什么。"
+      "title": "What code looks like when you're blind",
+      "url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "why": "从盲人视角看代码，刷新你对可访问性与编程工具的理解。"
     },
     {
-      "title": "CockroachDB 新版本将改为闭源",
-      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
-      "why": "又一个开源数据库转向闭源，看它给出的理由站不站得住。"
+      "title": "City Wikis could make the internet kinda fun again",
+      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+      "why": "城市维基的复兴点子，给厌倦算法推荐的人一点新希望。"
     }
   ],
   "growth": [
     {
-      "title": "具透 Plus：近期你可能感兴趣的小众硬件和外设",
-      "url": "https://sspai.com/prime/story/inside-release-notes-261218",
-      "why": "小屏手机和 Pebble 这类折腾，能给选设备提供具体参考。"
+      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+      "why": "真实案例：人体冬眠样状态持续30年，拓展对生理极限的认知。"
     },
     {
-      "title": "科技爱好者周刊（第 423 期）：密码学发生了什么事",
-      "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html",
-      "why": "把近期密码学动态串成一条线，比零散刷新闻更有用。"
+      "title": "装了啥：少数派编辑部的年度应用",
+      "url": "https://sspai.com/prime/story/zhuanglesha-261219",
+      "why": "编辑们的年度应用清单，可验证的工具选择，不是空泛推荐。"
     }
   ],
-  "closing": "今天最值得记住的是：验证过的代码也会错，签过名的包也会被换。",
-  "date": "2026-12-19",
-  "generated_at": "2026-12-19T09:34:01+08:00",
+  "closing": "今天的信息密度不错：省钱技巧、盲人编程视角、城市维基复兴，外加一个真实生理奇例和一份工具清单，值得花时间。",
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T09:20:51+08:00",
   "weather": {
     "city": "嘉定区",
     "region": "上海市, 中国",
-    "desc": "大毛毛雨",
-    "tmax": 7,
-    "tmin": 4,
+    "desc": "小雪",
+    "tmax": 6,
+    "tmin": -1,
     "rain": 100
   },
   "image": {
-    "title": "黑白相映的冬天",
-    "copyright": "两只正在爬树的大熊猫，四川省，中国 (© Juan Carlos Munoz/Minden)",
-    "url": "https://www.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+    "title": "温暖极夜",
+    "copyright": "哈姆诺伊上空的北极光，挪威 (© Piotr Krzeslak/Shutterstock)",
+    "url": "https://www.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
     "page": "https://www.bing.com"
   }
 }
