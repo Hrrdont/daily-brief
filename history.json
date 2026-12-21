@@ -2,54 +2,6 @@
   {
     "hot": [
       {
-        "title": "Nginx 曝未认证远程代码执行漏洞",
-        "url": "https://www.wiz.io/blog/nginx-http2-rce-vulnerabilities",
-        "why": "跑 Nginx 的人今天就得看，HTTP/2 未认证 RCE 不是小事"
-      },
-      {
-        "title": "Gemini 4 Neon 发布",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
-        "why": "新旗舰模型上线，值得亲手跑几个任务判断真实水平"
-      },
-      {
-        "title": "Unreal Tournament 2004 搬进浏览器",
-        "url": "https://ut2004.dev/",
-        "why": "老游戏靠浏览器重生的工程活，折腾 Web 技术的人会喜欢"
-      }
-    ],
-    "growth": [
-      {
-        "title": "剑桥词典 2026 年度词是“人”",
-        "url": "https://www.solidot.org/story?sid=85927",
-        "why": "AI 模糊人机边界时，这个词帮你重新想清楚自己在做什么"
-      },
-      {
-        "title": "10 月音乐精选：必听这 7 张新专辑",
-        "url": "https://sspai.com/post/118985",
-        "why": "有具体专辑可听，比空谈审美更能练出耳朵的判断力"
-      }
-    ],
-    "closing": "今天先补 Nginx 的洞，再花一小时亲手验证新模型，别只看评测。",
-    "date": "2026-11-19",
-    "generated_at": "2026-11-19T11:46:59+08:00",
-    "weather": {
-      "city": "嘉定区",
-      "region": "上海市, 中国",
-      "desc": "阴",
-      "tmax": 12,
-      "tmin": 3,
-      "rain": 0
-    },
-    "image": {
-      "title": "思想在此成形",
-      "copyright": "雕塑《知识之躯》，由豪梅·普兰萨创作，位于德国法兰克福的法兰克福歌德大学 (© Todamo/Shutterstock)",
-      "url": "https://www.bing.com/th?id=OHR.KnowledgeSculpture_ZH-CN3168800853_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "page": "https://www.bing.com"
-    }
-  },
-  {
-    "hot": [
-      {
         "title": "Anthropic 在纳斯达克完成历史性上市",
         "url": "https://www.reuters.com/business/finance/anthropics-historic-debut-put-ais-promise-peril-wall-st-test-2026-11-19/",
         "why": "AI 头部公司首次接受公开市场定价，是观察行业泡沫与真实需求的关键窗口。"
@@ -1432,6 +1384,54 @@
       "title": "温暖极夜",
       "copyright": "哈姆诺伊上空的北极光，挪威 (© Piotr Krzeslak/Shutterstock)",
       "url": "https://www.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "page": "https://www.bing.com"
+    }
+  },
+  {
+    "hot": [
+      {
+        "title": "我拿到了所有人的 Gemini 聊天标题实时流",
+        "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+        "why": "450 分热帖，看别人如何意外拿到海量用户数据，安全边界很值得警惕。"
+      },
+      {
+        "title": "2026 年入侵呈指数级增长，CVE 数量以 32 倍速度飙升",
+        "url": "https://www.petervijeh.com/projects/hacks-and-outages",
+        "why": "用数据看漏洞爆炸，比读十条安全新闻都直观。"
+      },
+      {
+        "title": "Mistral 5 架构笔记",
+        "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+        "why": "Raschka 逐层拆解新模型架构，想懂大模型设计的人别错过。"
+      }
+    ],
+    "growth": [
+      {
+        "title": "日本智能手机法实施一年：应用费用下降，仅 4% 换了浏览器或搜索",
+        "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+        "why": "政策落地后的真实数据，提醒你“有选择”和“真会换”是两回事。"
+      },
+      {
+        "title": "越来越多欧美男性终身未婚",
+        "url": "https://www.solidot.org/story?sid=86216",
+        "why": "2900 万人口普查数据分析，比情绪化的婚恋讨论靠谱得多。"
+      }
+    ],
+    "closing": "今天值得花时间的，是那些能让你重新校准判断的数据和拆解，而不是热闹本身。",
+    "date": "2026-12-21",
+    "generated_at": "2026-12-21T09:30:08+08:00",
+    "weather": {
+      "city": "嘉定区",
+      "region": "上海市, 中国",
+      "desc": "阴",
+      "tmax": 6,
+      "tmin": -4,
+      "rain": 0
+    },
+    "image": {
+      "title": "班夫的美景",
+      "copyright": "梦莲湖，班夫国家公园，加拿大 (© sara_winter/Getty Images)",
+      "url": "https://www.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "page": "https://www.bing.com"
     }
   }
