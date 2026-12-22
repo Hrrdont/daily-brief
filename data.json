@@ -1,48 +1,48 @@
 {
   "hot": [
     {
-      "title": "我拿到了所有人的 Gemini 聊天标题实时流",
-      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "why": "450 分热帖，看别人如何意外拿到海量用户数据，安全边界很值得警惕。"
+      "title": "Opus 5.6 写不出一个 tokenizer",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "why": "顶尖模型在基础分词器上翻车，正好检验你对模型能力的判断。"
     },
     {
-      "title": "2026 年入侵呈指数级增长，CVE 数量以 32 倍速度飙升",
-      "url": "https://www.petervijeh.com/projects/hacks-and-outages",
-      "why": "用数据看漏洞爆炸，比读十条安全新闻都直观。"
+      "title": "Opus 5.6 与 Sonnet 5.6 发布",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "why": "新版本能力与定价变化，直接影响你选模型和算成本。"
     },
     {
-      "title": "Mistral 5 架构笔记",
-      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-      "why": "Raschka 逐层拆解新模型架构，想懂大模型设计的人别错过。"
+      "title": "别取消订阅，把 traces 开源出来",
+      "url": "https://www.jonat.li/writing/share-your-traces",
+      "why": "用真实调用记录替代订阅，是能立刻动手的省钱与调试方法。"
     }
   ],
   "growth": [
     {
-      "title": "日本智能手机法实施一年：应用费用下降，仅 4% 换了浏览器或搜索",
-      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
-      "why": "政策落地后的真实数据，提醒你“有选择”和“真会换”是两回事。"
+      "title": "Kimi K3.2 Flash",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "why": "看新模型怎么在速度与成本上做取舍，可对照自己手头的调用。"
     },
     {
-      "title": "越来越多欧美男性终身未婚",
-      "url": "https://www.solidot.org/story?sid=86216",
-      "why": "2900 万人口普查数据分析，比情绪化的婚恋讨论靠谱得多。"
+      "title": "DeepSeek 低价可能促使 Anthropic 影响监管",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "why": "价格战如何变成政策博弈，帮你理解模型成本背后的商业逻辑。"
     }
   ],
-  "closing": "今天值得花时间的，是那些能让你重新校准判断的数据和拆解，而不是热闹本身。",
-  "date": "2026-12-21",
-  "generated_at": "2026-12-21T09:30:08+08:00",
+  "closing": "今天值得花时间的不是模型又强了多少，而是它们在哪翻车、成本怎么变。",
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T11:27:41+08:00",
   "weather": {
     "city": "嘉定区",
     "region": "上海市, 中国",
     "desc": "阴",
-    "tmax": 6,
-    "tmin": -4,
+    "tmax": 12,
+    "tmin": -1,
     "rain": 0
   },
   "image": {
-    "title": "班夫的美景",
-    "copyright": "梦莲湖，班夫国家公园，加拿大 (© sara_winter/Getty Images)",
-    "url": "https://www.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+    "title": "最长之夜的金色光芒",
+    "copyright": "七孔桥，昆明湖，颐和园，北京，中国 (© bingdian/Getty Images)",
+    "url": "https://www.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
     "page": "https://www.bing.com"
   }
 }
