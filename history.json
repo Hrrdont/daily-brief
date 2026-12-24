@@ -2,54 +2,6 @@
   {
     "hot": [
       {
-        "title": "Lean 形式化验证黎曼猜想",
-        "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
-        "why": "数学与形式化证明的交叉点，看机器如何啃下最难猜想。"
-      },
-      {
-        "title": "一粒药治胰腺癌，被称为数十年来最大突破",
-        "url": "https://www.theguardian.com/society/2026/nov/20/pill-pancreatic-cancer-breakthrough-daraxonrasib",
-        "why": "胰腺癌几乎无解，口服靶向药若成立，意义远超一般新药。"
-      },
-      {
-        "title": "PcapAnalyzer：自托管的抓包分析器，内置 27 种问题检测",
-        "url": "https://github.com/sebaandrada-cell/PcapAnalyzer",
-        "why": "网络排障常靠肉眼翻包，这个能自动标出问题，值得折腾。"
-      }
-    ],
-    "growth": [
-      {
-        "title": "这群在鸿蒙写应用的年轻人，只想做点「用得上」的",
-        "url": "https://sspai.com/post/119291",
-        "why": "看真实学生项目如何从比赛走到可用，比空谈学习路径实在。"
-      },
-      {
-        "title": "从深圳到上海，少数派的共创故事还在继续",
-        "url": "https://sspai.com/post/119318",
-        "why": "内容创作者如何跨城协作落地，有具体做法可借鉴。"
-      }
-    ],
-    "closing": "今天值得看的是数学被机器验证、医学的硬突破，以及能立刻上手的工具和真实项目经验。",
-    "date": "2026-11-22",
-    "generated_at": "2026-11-22T10:34:24+08:00",
-    "weather": {
-      "city": "嘉定区",
-      "region": "上海市, 中国",
-      "desc": "阴",
-      "tmax": 16,
-      "tmin": 5,
-      "rain": 0
-    },
-    "image": {
-      "title": "海浪间的庇护所",
-      "copyright": "西班牙坎塔布里亚自治区的圣胡斯塔隐修院与小教堂 (© Tramont_ana/Getty Images)",
-      "url": "https://www.bing.com/th?id=OHR.JustaHermitage_ZH-CN3751022621_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "page": "https://www.bing.com"
-    }
-  },
-  {
-    "hot": [
-      {
         "title": "本地 AI 入门：用 Inkling、Qwen 和 Unsloth 跑起来",
         "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
         "why": "想在自己机器上跑模型，这篇给了具体工具链和上手路径，不用先啃论文。"
@@ -1432,6 +1384,54 @@
       "title": "披上璀璨灯饰",
       "copyright": "穹顶餐厅，爱丁堡，苏格兰 (© Chris Mitchell Photography/Getty Images)",
       "url": "https://www.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "page": "https://www.bing.com"
+    }
+  },
+  {
+    "hot": [
+      {
+        "title": "我们正在进入软件奇点",
+        "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+        "why": "作者亲历AI写软件的速度变化，值得对照自己的判断。"
+      },
+      {
+        "title": "Shellvetica：把命令行做成字体实验",
+        "url": "https://eieio.games/shellvetica/",
+        "why": "一个把终端和字体玩出花的项目，适合启发你的折腾欲。"
+      },
+      {
+        "title": "科技爱好者周刊第424期：Awesome仓库不再awesome",
+        "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html",
+        "why": "开源精选仓库的维护困境，做开源的人都该看看。"
+      }
+    ],
+    "growth": [
+      {
+        "title": "从习惯养成的视角，重新设计2027年的「年度计划」",
+        "url": "https://sspai.com/post/120381",
+        "why": "用习惯机制替代意志力，计划方法可落地可验证。"
+      },
+      {
+        "title": "Opus 5.6超越5.5成为最居高临下的模型",
+        "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+        "why": "提醒你AI的语气偏见会影响判断，用模型时多留个心眼。"
+      }
+    ],
+    "closing": "今天少看一条热点，多试一个能动手验证的小项目。",
+    "date": "2026-12-24",
+    "generated_at": "2026-12-24T10:53:19+08:00",
+    "weather": {
+      "city": "嘉定区",
+      "region": "上海市, 中国",
+      "desc": "大毛毛雨",
+      "tmax": 9,
+      "tmin": 6,
+      "rain": 98
+    },
+    "image": {
+      "title": "圣诞节前夜",
+      "copyright": "圣诞集市上的雪花球，萨尔茨堡，奥地利 (© George Pachantouris/Getty Images)",
+      "url": "https://www.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "page": "https://www.bing.com"
     }
   }
