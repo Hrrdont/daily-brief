@@ -1,48 +1,48 @@
 {
   "hot": [
     {
-      "title": "开源 AI 支持者正在华盛顿组织起来，准备打一场仗",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "why": "开源 AI 的监管博弈要开始了，这会影响你以后能用什么模型。"
+      "title": "Freenet 1.0 发布",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "why": "去中心化网络十多年后发1.0，值得看它现在真能干什么"
     },
     {
-      "title": "Anacron 上游自 2025 年 12 月起被植入后门",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-      "why": "你服务器上可能就装着它，供应链攻击离你并不远。"
+      "title": "Inference Cooperative：算力合作社文档",
+      "url": "https://docs.inference.coop/",
+      "why": "把推理算力做成合作社，是AI基础设施里少见的另类路线"
     },
     {
-      "title": "从 TLS 漏洞到零点击 AirDrop 攻击链",
-      "url": "https://calif.io/research/airdrop",
-      "why": "苹果设备用户该看看，一个 TLS 漏洞怎么串成完整攻击链。"
+      "title": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "why": "讨论大模型陷入异常吸引态，适合想理解模型行为边界的人"
     }
   ],
   "growth": [
     {
-      "title": "30 岁开始的养老计划：为了 80 岁还能独立拉屎",
-      "url": "https://sspai.com/post/121231",
-      "why": "不谈鸡汤，只谈可验证的身体底线：能自己上厕所。"
+      "title": "城市漫步指南：如果在神户悠闲地「生活」一天",
+      "url": "https://sspai.com/post/121353",
+      "why": "无打卡计划的旅居记录，可验证的慢节奏生活样本"
     },
     {
-      "title": "科技爱好者周刊（第 425 期）：数学末日",
-      "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html",
-      "why": "AI 写证明的时代，数学家的焦虑值得你花十分钟。"
+      "title": "Dolphin Progress Release 2612",
+      "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+      "why": "模拟器项目公开进展报告，学开源协作和长期维护的实操"
     }
   ],
-  "closing": "今天的关键词是：开源 AI 要上桌谈判了，而你的服务器和手机都该查查漏洞。",
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25T10:43:49+08:00",
+  "closing": "今天值得看的是Freenet 1.0与算力合作社这类基础设施新动向，成长部分则用神户慢旅居和Dolphin进展报告做可验证的参照。",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T10:33:54+08:00",
   "weather": {
     "city": "嘉定区",
     "region": "上海市, 中国",
-    "desc": "毛毛雨",
-    "tmax": 8,
-    "tmin": 2,
-    "rain": 100
+    "desc": "大部晴",
+    "tmax": 2,
+    "tmin": -4,
+    "rain": 0
   },
   "image": {
-    "title": "节日快乐！",
-    "copyright": "冬日里的驯鹿，拉普兰大区，芬兰 (© Oliver Borchert/Shutterstock)",
-    "url": "https://www.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+    "title": "去户外透透气",
+    "copyright": "峰区国家公园，德比郡，英格兰 (© Pete Rowbottom/Getty Images)",
+    "url": "https://www.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
     "page": "https://www.bing.com"
   }
 }

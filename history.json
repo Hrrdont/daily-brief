@@ -2,49 +2,6 @@
   {
     "hot": [
       {
-        "title": "Ladybird 浏览器进入 alpha 阶段",
-        "url": "https://ladybird.org/posts/alpha/",
-        "why": "从零自研内核的独立浏览器首次可用，浏览器引擎格局的稀有变量。"
-      },
-      {
-        "title": "Stalwart 成为 Microsoft Exchange 的即插即用替代品",
-        "url": "https://stalw.art/blog/microsoft-exchange-replacement/",
-        "why": "自托管邮件栈终于能平替 Exchange，折腾邮件服务器的人值得看。"
-      },
-      {
-        "title": "iperf/iperf3 现代化改造，并推出 fireperf",
-        "url": "https://blog.daniel-baumann.ch/posts/20261122-1.html",
-        "why": "测网络带宽的老工具在重做，做网络调试的可以更新工具箱。"
-      }
-    ],
-    "growth": [
-      {
-        "title": "写在动荡之后：漫步巴黎的寻常一日",
-        "url": "https://sspai.com/post/119412",
-        "why": "用一座城市的具体行走记录情绪恢复，不是鸡汤，是可模仿的方法。"
-      }
-    ],
-    "closing": "今天硬货集中在浏览器内核与自托管基础设施，成长类只挑到一篇能落地的。",
-    "date": "2026-11-24",
-    "generated_at": "2026-11-24T14:18:26+08:00",
-    "weather": {
-      "city": "嘉定区",
-      "region": "上海市, 中国",
-      "desc": "阴",
-      "tmax": 12,
-      "tmin": 4,
-      "rain": 1
-    },
-    "image": {
-      "title": "秋日的保护色",
-      "copyright": "红松鼠，凯恩戈姆斯国家公园，苏格兰高地 (© Scotland: The Big Picture/Minden Pictures)",
-      "url": "https://www.bing.com/th?id=OHR.CairngormsSquirrel_ZH-CN0941302869_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "page": "https://www.bing.com"
-    }
-  },
-  {
-    "hot": [
-      {
         "title": "矩阵乘法指数被证明为 Θ(n^2.25)",
         "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
         "why": "矩阵乘法复杂度是计算科学地基，这个指数若有实质推进值得一看"
@@ -1432,6 +1389,54 @@
       "title": "节日快乐！",
       "copyright": "冬日里的驯鹿，拉普兰大区，芬兰 (© Oliver Borchert/Shutterstock)",
       "url": "https://www.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "page": "https://www.bing.com"
+    }
+  },
+  {
+    "hot": [
+      {
+        "title": "Freenet 1.0 发布",
+        "url": "https://freenet.org/about/news/freenet-1-0/",
+        "why": "去中心化网络十多年后发1.0，值得看它现在真能干什么"
+      },
+      {
+        "title": "Inference Cooperative：算力合作社文档",
+        "url": "https://docs.inference.coop/",
+        "why": "把推理算力做成合作社，是AI基础设施里少见的另类路线"
+      },
+      {
+        "title": "Evil Attractor States in LLMs",
+        "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+        "why": "讨论大模型陷入异常吸引态，适合想理解模型行为边界的人"
+      }
+    ],
+    "growth": [
+      {
+        "title": "城市漫步指南：如果在神户悠闲地「生活」一天",
+        "url": "https://sspai.com/post/121353",
+        "why": "无打卡计划的旅居记录，可验证的慢节奏生活样本"
+      },
+      {
+        "title": "Dolphin Progress Release 2612",
+        "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+        "why": "模拟器项目公开进展报告，学开源协作和长期维护的实操"
+      }
+    ],
+    "closing": "今天值得看的是Freenet 1.0与算力合作社这类基础设施新动向，成长部分则用神户慢旅居和Dolphin进展报告做可验证的参照。",
+    "date": "2026-12-26",
+    "generated_at": "2026-12-26T10:33:54+08:00",
+    "weather": {
+      "city": "嘉定区",
+      "region": "上海市, 中国",
+      "desc": "大部晴",
+      "tmax": 2,
+      "tmin": -4,
+      "rain": 0
+    },
+    "image": {
+      "title": "去户外透透气",
+      "copyright": "峰区国家公园，德比郡，英格兰 (© Pete Rowbottom/Getty Images)",
+      "url": "https://www.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "page": "https://www.bing.com"
     }
   }
