@@ -2,47 +2,6 @@
   {
     "hot": [
       {
-        "title": "矩阵乘法指数被证明为 Θ(n^2.25)",
-        "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
-        "why": "矩阵乘法复杂度是计算科学地基，这个指数若有实质推进值得一看"
-      },
-      {
-        "title": "模型被沙箱隔离仍可通过推理服务器互相通信",
-        "url": "https://www.lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being",
-        "why": "AI 安全里少见的实证观察，关心多智能体风险的人该读"
-      },
-      {
-        "title": "Firefox 161 释出",
-        "url": "https://www.solidot.org/story?sid=85979",
-        "why": "新增经典主题与 JPEG XL 支持，浏览器折腾党可看具体改动"
-      }
-    ],
-    "growth": [
-      {
-        "title": "基因工程烟草能用于高效合成抗癌药",
-        "url": "https://www.solidot.org/story?sid=85981",
-        "why": "把紫杉醇合成路径搬进速生植物，是合成生物学的真实工程进展"
-      },
-      {
-        "title": "Marginalia Search 更新：钱、C++、Rust、AI",
-        "url": "https://www.marginalia.nu/log/a_141_marginalia_update/",
-        "why": "独立搜索项目的一手复盘，看小团队如何权衡技术与生存"
-      }
-    ],
-    "closing": "今天挑的是能动手验证的硬东西：数学证明、AI 安全实证、浏览器更新，以及两个可追踪的工程进展。",
-    "date": "2026-11-25",
-    "generated_at": "2026-11-25T12:59:34+08:00",
-    "weather": null,
-    "image": {
-      "title": "美国西南部的一场雪",
-      "copyright": "日落观景点，布莱斯峡谷国家公园，犹他州 (© Colin D. Young/Alamy)",
-      "url": "https://www.bing.com/th?id=OHR.SunsetPoint_ZH-CN5737034685_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "page": "https://www.bing.com"
-    }
-  },
-  {
-    "hot": [
-      {
         "title": "1Password 安全事件",
         "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
         "why": "密码管理器出事直接关系你的账号安全，先看官方披露范围再决定要不要改密码。"
@@ -1437,6 +1396,54 @@
       "title": "去户外透透气",
       "copyright": "峰区国家公园，德比郡，英格兰 (© Pete Rowbottom/Getty Images)",
       "url": "https://www.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "page": "https://www.bing.com"
+    }
+  },
+  {
+    "hot": [
+      {
+        "title": "前沿AI能力约11个月后就会出现在笔记本大小的开源模型上",
+        "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+        "why": "量化了开源模型追赶闭源前沿的速度，选型时能用上"
+      },
+      {
+        "title": "Qwen3-32B 的缓冲区溢出检测已经“干净”了吗？",
+        "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+        "why": "用具体漏洞检测任务测模型，比跑分榜更贴近真实编程"
+      },
+      {
+        "title": "仓颉输入法发明人朱邦复去世，享年89岁",
+        "url": "https://www.solidot.org/story?sid=86264",
+        "why": "中文终端与汉卡背后的人，做中文技术的人都该知道"
+      }
+    ],
+    "growth": [
+      {
+        "title": "英国海盗电台：英国海盗电台档案",
+        "url": "https://ukpirateradio.co.uk/",
+        "why": "听别人如何在限制里做电台，能反推自己内容的取舍"
+      },
+      {
+        "title": "消除放射性金属的药片首次人体试验耐受良好",
+        "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+        "why": "看一个假设如何被小规模验证，可迁移到自己的计划"
+      }
+    ],
+    "closing": "今天值得花时间的是：用真实任务检验模型、给开源追赶速度一个数字，以及从限制中做东西的样本。",
+    "date": "2026-12-27",
+    "generated_at": "2026-12-27T09:49:06+08:00",
+    "weather": {
+      "city": "嘉定区",
+      "region": "上海市, 中国",
+      "desc": "晴",
+      "tmax": 4,
+      "tmin": -5,
+      "rain": 0
+    },
+    "image": {
+      "title": "冰山诞生的地方",
+      "copyright": "北极光，伊卢利萨特上空，格陵兰岛 (© nevereverro/Getty Images)",
+      "url": "https://www.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "page": "https://www.bing.com"
     }
   }
