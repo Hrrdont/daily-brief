@@ -1,48 +1,48 @@
 {
   "hot": [
     {
-      "title": "前沿AI能力约11个月后就会出现在笔记本大小的开源模型上",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "why": "量化了开源模型追赶闭源前沿的速度，选型时能用上"
+      "title": "M4 Max 跑 Linux：续航最高提升 2.8 倍",
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "why": "苹果芯片装 Linux 的续航短板，这次有人给出实测数据，折腾党值得看。"
     },
     {
-      "title": "Qwen3-32B 的缓冲区溢出检测已经“干净”了吗？",
-      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-      "why": "用具体漏洞检测任务测模型，比跑分榜更贴近真实编程"
+      "title": "JSON Huang：在 GPU 上解析 JSON 的算法",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "why": "把最琐碎的解析搬到 GPU，思路本身就有启发，做数据管道的可以借。"
     },
     {
-      "title": "仓颉输入法发明人朱邦复去世，享年89岁",
-      "url": "https://www.solidot.org/story?sid=86264",
-      "why": "中文终端与汉卡背后的人，做中文技术的人都该知道"
+      "title": "用任意代码执行在《超级马里奥兄弟》里跑神经网络",
+      "url": "https://echo.ls/smb1-ace/",
+      "why": "老游戏卡带里塞进神经网络，极端约束下的工程创意，看个乐也长见识。"
     }
   ],
   "growth": [
     {
-      "title": "英国海盗电台：英国海盗电台档案",
-      "url": "https://ukpirateradio.co.uk/",
-      "why": "听别人如何在限制里做电台，能反推自己内容的取舍"
+      "title": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
+      "url": "https://sspai.com/post/121442",
+      "why": "把 AI 说成乘数，提醒你另一边是自己——可对照检查自己最近在积累什么。"
     },
     {
-      "title": "消除放射性金属的药片首次人体试验耐受良好",
-      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
-      "why": "看一个假设如何被小规模验证，可迁移到自己的计划"
+      "title": "Pulling up the ladder, locking down the future",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "why": "讨论前人如何抬高门槛，帮你判断该抢什么位置，而不是只等红利。"
     }
   ],
-  "closing": "今天值得花时间的是：用真实任务检验模型、给开源追赶速度一个数字，以及从限制中做东西的样本。",
-  "date": "2026-12-27",
-  "generated_at": "2026-12-27T09:49:06+08:00",
+  "closing": "今天值得看的是：苹果芯片跑 Linux 的实测、GPU 上解析 JSON 的怪招，以及把 AI 当乘数时你该补的那一半。",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T10:18:59+08:00",
   "weather": {
     "city": "嘉定区",
     "region": "上海市, 中国",
-    "desc": "晴",
-    "tmax": 4,
-    "tmin": -5,
+    "desc": "大部晴",
+    "tmax": 10,
+    "tmin": -2,
     "rain": 0
   },
   "image": {
-    "title": "冰山诞生的地方",
-    "copyright": "北极光，伊卢利萨特上空，格陵兰岛 (© nevereverro/Getty Images)",
-    "url": "https://www.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+    "title": "砂岩上的雕刻",
+    "copyright": "萨斯巴胡神庙，瓜廖尔堡，中央邦，印度 (© ImagesofIndia/Shutterstock)",
+    "url": "https://www.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
     "page": "https://www.bing.com"
   }
 }
