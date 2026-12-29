@@ -1,48 +1,48 @@
 {
   "hot": [
     {
-      "title": "M4 Max 跑 Linux：续航最高提升 2.8 倍",
-      "url": "https://axxzywastaken.github.io/aurora-feed/",
-      "why": "苹果芯片装 Linux 的续航短板，这次有人给出实测数据，折腾党值得看。"
+      "title": "Ansible 官方 Galaxy registry 遭重大入侵",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "why": "官方仓库被攻破，你拉的 role 可能带毒，得知道影响面。"
     },
     {
-      "title": "JSON Huang：在 GPU 上解析 JSON 的算法",
-      "url": "http://chunkofcoal.com/posts/gpu-json/",
-      "why": "把最琐碎的解析搬到 GPU，思路本身就有启发，做数据管道的可以借。"
+      "title": "2027 年哪些作品将进入公有领域",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "why": "一年一度的版权到期清单，做创作和素材的可以提前布局。"
     },
     {
-      "title": "用任意代码执行在《超级马里奥兄弟》里跑神经网络",
-      "url": "https://echo.ls/smb1-ace/",
-      "why": "老游戏卡带里塞进神经网络，极端约束下的工程创意，看个乐也长见识。"
+      "title": "Three.js 做黏土定格动画",
+      "url": "https://github.com/fournarin/claymation",
+      "why": "纯浏览器实现定格质感，动手党可以直接拆源码学渲染技巧。"
     }
   ],
   "growth": [
     {
-      "title": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
-      "url": "https://sspai.com/post/121442",
-      "why": "把 AI 说成乘数，提醒你另一边是自己——可对照检查自己最近在积累什么。"
+      "title": "App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你",
+      "url": "https://sspai.com/post/120982",
+      "why": "作者为搞清摄影本质自己写了个 App，是能验证的折腾路径。"
     },
     {
-      "title": "Pulling up the ladder, locking down the future",
-      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-      "why": "讨论前人如何抬高门槛，帮你判断该抢什么位置，而不是只等红利。"
+      "title": "The Mind of a DeepSeek Engineer",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "why": "看一线工程师怎么做判断和取舍，比读方法论文章实在。"
     }
   ],
-  "closing": "今天值得看的是：苹果芯片跑 Linux 的实测、GPU 上解析 JSON 的怪招，以及把 AI 当乘数时你该补的那一半。",
-  "date": "2026-12-28",
-  "generated_at": "2026-12-28T10:18:59+08:00",
+  "closing": "今天最该花时间的是那条供应链安全警报，其余按兴趣挑。",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T12:22:29+08:00",
   "weather": {
     "city": "嘉定区",
     "region": "上海市, 中国",
-    "desc": "大部晴",
-    "tmax": 10,
-    "tmin": -2,
+    "desc": "阴",
+    "tmax": 11,
+    "tmin": -1,
     "rain": 0
   },
   "image": {
-    "title": "砂岩上的雕刻",
-    "copyright": "萨斯巴胡神庙，瓜廖尔堡，中央邦，印度 (© ImagesofIndia/Shutterstock)",
-    "url": "https://www.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+    "title": "初尝巧克力山",
+    "copyright": "巧克力山，薄荷岛，菲律宾 (© Maciej Rutkowski/Getty Images)",
+    "url": "https://www.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
     "page": "https://www.bing.com"
   }
 }
