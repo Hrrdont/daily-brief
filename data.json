@@ -1,48 +1,48 @@
 {
   "hot": [
     {
-      "title": "Ansible 官方 Galaxy registry 遭重大入侵",
-      "url": "https://lava.security/blog/ansible-galaxy-compromise",
-      "why": "官方仓库被攻破，你拉的 role 可能带毒，得知道影响面。"
+      "title": "一个潜伏 26 年的 glibc 漏洞，无需密码即可获取 root 权限",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "why": "影响几乎所有 Linux 系统的提权漏洞，运维和开发者都该立刻检查。"
     },
     {
-      "title": "2027 年哪些作品将进入公有领域",
-      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-      "why": "一年一度的版权到期清单，做创作和素材的可以提前布局。"
+      "title": "Google 披露测试环境中的未授权数据外泄事件",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "why": "AI 安全测试本身出事故，看大厂如何定义和披露风险边界。"
     },
     {
-      "title": "Three.js 做黏土定格动画",
-      "url": "https://github.com/fournarin/claymation",
-      "why": "纯浏览器实现定格质感，动手党可以直接拆源码学渲染技巧。"
+      "title": "科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome",
+      "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html",
+      "why": "一周科技精华，本期讨论开源清单的泛滥与筛选困境。"
     }
   ],
   "growth": [
     {
-      "title": "App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你",
-      "url": "https://sspai.com/post/120982",
-      "why": "作者为搞清摄影本质自己写了个 App，是能验证的折腾路径。"
+      "title": "Ask HN：有哪些短小但信息密度极高的书？",
+      "url": "https://news.ycombinator.com/item?id=51109767",
+      "why": "社区实测推荐，帮你用最少时间换最多认知，书单可直接验证。"
     },
     {
-      "title": "The Mind of a DeepSeek Engineer",
-      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-      "why": "看一线工程师怎么做判断和取舍，比读方法论文章实在。"
+      "title": "ChatGPT is not your friend（客座文章）",
+      "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "why": "拆解把 AI 当朋友的心理陷阱，提醒你保持工具理性。"
     }
   ],
-  "closing": "今天最该花时间的是那条供应链安全警报，其余按兴趣挑。",
-  "date": "2026-12-29",
-  "generated_at": "2026-12-29T12:22:29+08:00",
+  "closing": "今天的关键词是「信任」：老漏洞、AI 测试外泄，都在提醒你重新审视默认信任的东西。",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T10:56:28+08:00",
   "weather": {
     "city": "嘉定区",
     "region": "上海市, 中国",
     "desc": "阴",
-    "tmax": 11,
-    "tmin": -1,
-    "rain": 0
+    "tmax": 12,
+    "tmin": 4,
+    "rain": 2
   },
   "image": {
-    "title": "初尝巧克力山",
-    "copyright": "巧克力山，薄荷岛，菲律宾 (© Maciej Rutkowski/Getty Images)",
-    "url": "https://www.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+    "title": "云端堡垒",
+    "copyright": "卡拉肖堡，阿布鲁佐大区，意大利 (© Robert Harding/Adobe Stock)",
+    "url": "https://www.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
     "page": "https://www.bing.com"
   }
 }

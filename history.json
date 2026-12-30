@@ -2,54 +2,6 @@
   {
     "hot": [
       {
-        "title": "我把Steam复刻搬进了B站游玩Toy【点击即玩】ToyToy【B站AI创造公开赛】",
-        "url": "https://b23.tv/BV119yCzcEBd",
-        "why": "MARK__33 · 107 万播放，命中你在意的技术/知识方向"
-      },
-      {
-        "title": "大肥鱼害得全校都知道我爸的名字了！【人和肥鱼06】【AI演绎小剧场】",
-        "url": "https://b23.tv/BV1f414zBEJ5",
-        "why": "双叶吸咖喱 · 71 万播放，命中你在意的技术/知识方向"
-      },
-      {
-        "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-        "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-        "why": "Hacker News 196 分 · research.google"
-      },
-      {
-        "title": "GPT 6.2 Astra Solves a Historical Mystery",
-        "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-        "why": "Hacker News 368 分 · generativehistory.substack.com"
-      }
-    ],
-    "growth": [
-      {
-        "title": "本月玩什么｜GTA VI、塞尔达传说 时之笛、魔兽世界：无限",
-        "url": "https://sspai.com/post/119686",
-        "why": "少数派：具体可操作的效率/生活议题"
-      }
-    ],
-    "closing": "今天只看一条的话：我把Steam复刻搬进了B站游玩Toy【点击即玩】ToyToy【B站AI创造公开赛】",
-    "date": "2026-11-28",
-    "generated_at": "2026-11-28T12:09:35+08:00",
-    "weather": {
-      "city": "嘉定区",
-      "region": "上海市, 中国",
-      "desc": "阴",
-      "tmax": 14,
-      "tmin": 6,
-      "rain": 0
-    },
-    "image": {
-      "title": "跨越时光的桥梁",
-      "copyright": "捷克布拉格老城区与伏尔塔瓦河 (© Lara_Uhryn/Getty Images)",
-      "url": "https://www.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "page": "https://www.bing.com"
-    }
-  },
-  {
-    "hot": [
-      {
         "title": "中国大爷豆包大战美警，AI助手差点成法外狂徒！",
         "url": "https://b23.tv/BV1Tp1WzyETH",
         "why": "爱看热闹的大鹏 · 119 万播放，命中你在意的技术/知识方向"
@@ -1451,6 +1403,54 @@
       "title": "初尝巧克力山",
       "copyright": "巧克力山，薄荷岛，菲律宾 (© Maciej Rutkowski/Getty Images)",
       "url": "https://www.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "page": "https://www.bing.com"
+    }
+  },
+  {
+    "hot": [
+      {
+        "title": "一个潜伏 26 年的 glibc 漏洞，无需密码即可获取 root 权限",
+        "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+        "why": "影响几乎所有 Linux 系统的提权漏洞，运维和开发者都该立刻检查。"
+      },
+      {
+        "title": "Google 披露测试环境中的未授权数据外泄事件",
+        "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+        "why": "AI 安全测试本身出事故，看大厂如何定义和披露风险边界。"
+      },
+      {
+        "title": "科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome",
+        "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html",
+        "why": "一周科技精华，本期讨论开源清单的泛滥与筛选困境。"
+      }
+    ],
+    "growth": [
+      {
+        "title": "Ask HN：有哪些短小但信息密度极高的书？",
+        "url": "https://news.ycombinator.com/item?id=51109767",
+        "why": "社区实测推荐，帮你用最少时间换最多认知，书单可直接验证。"
+      },
+      {
+        "title": "ChatGPT is not your friend（客座文章）",
+        "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+        "why": "拆解把 AI 当朋友的心理陷阱，提醒你保持工具理性。"
+      }
+    ],
+    "closing": "今天的关键词是「信任」：老漏洞、AI 测试外泄，都在提醒你重新审视默认信任的东西。",
+    "date": "2026-12-30",
+    "generated_at": "2026-12-30T10:56:28+08:00",
+    "weather": {
+      "city": "嘉定区",
+      "region": "上海市, 中国",
+      "desc": "阴",
+      "tmax": 12,
+      "tmin": 4,
+      "rain": 2
+    },
+    "image": {
+      "title": "云端堡垒",
+      "copyright": "卡拉肖堡，阿布鲁佐大区，意大利 (© Robert Harding/Adobe Stock)",
+      "url": "https://www.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "page": "https://www.bing.com"
     }
   }
