@@ -2,54 +2,6 @@
   {
     "hot": [
       {
-        "title": "中国大爷豆包大战美警，AI助手差点成法外狂徒！",
-        "url": "https://b23.tv/BV1Tp1WzyETH",
-        "why": "爱看热闹的大鹏 · 119 万播放，命中你在意的技术/知识方向"
-      },
-      {
-        "title": "在B站就能玩到的搜打撤游戏，点击即玩！【B站AI创造公开赛】",
-        "url": "https://b23.tv/BV1CV1szzEWt",
-        "why": "土豆味小哲 · 61 万播放，命中你在意的技术/知识方向"
-      },
-      {
-        "title": "PocketBase has moved off GitHub",
-        "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-        "why": "Hacker News 211 分 · github.com"
-      },
-      {
-        "title": "Audible removes download option for purchased audiobooks",
-        "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-        "why": "Hacker News 1164 分 · consumerrights.wiki"
-      }
-    ],
-    "growth": [
-      {
-        "title": "「黑五」值得买：不容错过的数码硬件优惠",
-        "url": "https://sspai.com/post/119651",
-        "why": "少数派：具体可操作的效率/生活议题"
-      }
-    ],
-    "closing": "今天只看一条的话：中国大爷豆包大战美警，AI助手差点成法外狂徒！",
-    "date": "2026-11-29",
-    "generated_at": "2026-11-29T11:11:20+08:00",
-    "weather": {
-      "city": "嘉定区",
-      "region": "上海市, 中国",
-      "desc": "晴",
-      "tmax": 15,
-      "tmin": 2,
-      "rain": 0
-    },
-    "image": {
-      "title": "掠过海面",
-      "copyright": "俯瞰挪威特罗姆瑟的索马若伊大桥 (© Roberto Moiola/Sysaworld/Getty Images)",
-      "url": "https://www.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "page": "https://www.bing.com"
-    }
-  },
-  {
-    "hot": [
-      {
         "title": "deepseek翻唱《One Last Kiss》感谢大肥鱼来到我的世界【AI MV大赛】",
         "url": "https://b23.tv/BV1iR1TzmEis",
         "why": "星落落_oi · 126 万播放，命中你在意的技术/知识方向"
@@ -1451,6 +1403,54 @@
       "title": "云端堡垒",
       "copyright": "卡拉肖堡，阿布鲁佐大区，意大利 (© Robert Harding/Adobe Stock)",
       "url": "https://www.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "page": "https://www.bing.com"
+    }
+  },
+  {
+    "hot": [
+      {
+        "title": "Ladybird 浏览器现已支持 Windows（Alpha 版）",
+        "url": "https://ladybird.org/posts/windows-alpha/",
+        "why": "独立引擎浏览器从零做 Windows 版，是观察非 Chromium 路线能否活下来的窗口。"
+      },
+      {
+        "title": "NIST 密码算法迁移项目",
+        "url": "https://csrc.nist.gov/projects/crypto-transitions",
+        "why": "后量子迁移是未来几年所有系统都要面对的工程债，官方路线图值得提前看。"
+      },
+      {
+        "title": "BBB(3,3) > 10↑↑↑3：忙碌海狸新纪录",
+        "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+        "why": "一个具体可验证的数学新纪录，适合看人怎么把不可计算问题推进一小步。"
+      }
+    ],
+    "growth": [
+      {
+        "title": "抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道",
+        "url": "https://sspai.com/post/121517",
+        "why": "有具体做法和成本账，不是“热爱生活”式鸡汤，能直接照着试。"
+      },
+      {
+        "title": "科技爱好者周刊（第 425 期）：数学末日",
+        "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html",
+        "why": "周刊里常夹着可动手验证的小工具和思路，比泛泛的成长文有用。"
+      }
+    ],
+    "closing": "今天重点看 Ladybird 的 Windows 版和后量子迁移路线图，成长项挑那篇能照着做的咖啡降本。",
+    "date": "2026-12-31",
+    "generated_at": "2026-12-31T10:57:58+08:00",
+    "weather": {
+      "city": "嘉定区",
+      "region": "上海市, 中国",
+      "desc": "毛毛雨",
+      "tmax": 12,
+      "tmin": 3,
+      "rain": 59
+    },
+    "image": {
+      "title": "再见，2026！",
+      "copyright": "跨年夜午夜的大本钟，伦敦，英格兰 (© oversnap/Getty Images)",
+      "url": "https://www.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "page": "https://www.bing.com"
     }
   }
