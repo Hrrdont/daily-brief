@@ -2,54 +2,6 @@
   {
     "hot": [
       {
-        "title": "deepseek翻唱《One Last Kiss》感谢大肥鱼来到我的世界【AI MV大赛】",
-        "url": "https://b23.tv/BV1iR1TzmEis",
-        "why": "星落落_oi · 126 万播放，命中你在意的技术/知识方向"
-      },
-      {
-        "title": "「第一人称」真实的《狮驼岭》有多恐怖？【AI全民制作人】",
-        "url": "https://b23.tv/BV1dw1gzDErU",
-        "why": "Sora_Vex · 218 万播放，命中你在意的技术/知识方向"
-      },
-      {
-        "title": "Claude and I found a dwarf planet candidate",
-        "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-        "why": "Hacker News 202 分 · joshuawolk.com"
-      },
-      {
-        "title": "Post-Quantum Encryption Adoption",
-        "url": "https://radar.cloudflare.com/post-quantum",
-        "why": "Hacker News 134 分 · radar.cloudflare.com"
-      }
-    ],
-    "growth": [
-      {
-        "title": "派早报：Anthropic 否认 Claude 故意破坏行为",
-        "url": "https://sspai.com/post/119766",
-        "why": "少数派：具体可操作的效率/生活议题"
-      }
-    ],
-    "closing": "今天只看一条的话：deepseek翻唱《One Last Kiss》感谢大肥鱼来到我的世界【AI MV大赛】",
-    "date": "2026-11-30",
-    "generated_at": "2026-11-30T11:39:25+08:00",
-    "weather": {
-      "city": "嘉定区",
-      "region": "上海市, 中国",
-      "desc": "晴",
-      "tmax": 22,
-      "tmin": 8,
-      "rain": 0
-    },
-    "image": {
-      "title": "滑移中的斯凯岛",
-      "copyright": "奎雷英，特罗特尼什半岛，斯凯岛，苏格兰 (© Matt Anderson Photography/Getty Images)",
-      "url": "https://www.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "page": "https://www.bing.com"
-    }
-  },
-  {
-    "hot": [
-      {
         "title": "亚马逊透露 AI 驱动的字处理和电子表格应用挑战微软",
         "url": "https://www.solidot.org/story?sid=86038",
         "why": "Solidot · 中文科技新闻，今天 B站 热榜抓不到时的替代"
@@ -1451,6 +1403,54 @@
       "title": "再见，2026！",
       "copyright": "跨年夜午夜的大本钟，伦敦，英格兰 (© oversnap/Getty Images)",
       "url": "https://www.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "page": "https://www.bing.com"
+    }
+  },
+  {
+    "hot": [
+      {
+        "title": "River-1-Base：2.66T 参数开放权重模型",
+        "url": "https://river.ai/river-1-base",
+        "why": "2.66T 开放权重，值得看它如何把超大模型放出来。"
+      },
+      {
+        "title": "Claude Sift Beacon Evidence",
+        "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+        "why": "703 分的 GitHub 项目，看它到底在证明什么。"
+      },
+      {
+        "title": "The $25B Eigenvector [PDF]",
+        "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+        "why": "线性代数的一个向量值 250 亿美元，故事很硬核。"
+      }
+    ],
+    "growth": [
+      {
+        "title": "Open Problems in History",
+        "url": "https://historyproblems.com/about",
+        "why": "历史学把未解问题列成清单，适合练习找可验证问题。"
+      },
+      {
+        "title": "告别 2026，用这些数据回顾这一年",
+        "url": "https://sspai.com/post/121840",
+        "why": "用真实数据回看一年，比空泛总结更能校准自己。"
+      }
+    ],
+    "closing": "今天优先看 River-1-Base 和那篇 250 亿美元特征向量的 PDF，其余按兴趣取舍。",
+    "date": "2027-01-01",
+    "generated_at": "2027-01-01T11:04:57+08:00",
+    "weather": {
+      "city": "嘉定区",
+      "region": "上海市, 中国",
+      "desc": "阴",
+      "tmax": 3,
+      "tmin": -3,
+      "rain": 24
+    },
+    "image": {
+      "title": "新年小憩",
+      "copyright": "在树上休息的狮子，塞伦盖蒂国家公园，坦桑尼亚 (© Photoservice/Getty Images Plus)",
+      "url": "https://www.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "page": "https://www.bing.com"
     }
   }
