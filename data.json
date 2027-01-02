@@ -1,48 +1,48 @@
 {
   "hot": [
     {
-      "title": "River-1-Base：2.66T 参数开放权重模型",
-      "url": "https://river.ai/river-1-base",
-      "why": "2.66T 开放权重，值得看它如何把超大模型放出来。"
+      "title": "TRELLIS.3：微软开源的三维生成模型",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "why": "三维生成又进一步，做3D或游戏资产的人该看看"
     },
     {
-      "title": "Claude Sift Beacon Evidence",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "why": "703 分的 GitHub 项目，看它到底在证明什么。"
+      "title": "Show HN: OoOpsie – 乱序执行流水线模拟器与交互式探索器",
+      "url": "https://ooopsie.dev/",
+      "why": "把CPU乱序执行变成能点着玩的图，学体系结构最直观"
     },
     {
-      "title": "The $25B Eigenvector [PDF]",
-      "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
-      "why": "线性代数的一个向量值 250 亿美元，故事很硬核。"
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "why": "Simon Willison年度复盘，讲清今年LLM真正变在哪"
     }
   ],
   "growth": [
     {
-      "title": "Open Problems in History",
-      "url": "https://historyproblems.com/about",
-      "why": "历史学把未解问题列成清单，适合练习找可验证问题。"
+      "title": "2026 年可能是程序员停止手写代码的第一年",
+      "url": "https://www.solidot.org/story?sid=86317",
+      "why": "可对照自己的日常：你还在手写多少，监控多少"
     },
     {
-      "title": "告别 2026，用这些数据回顾这一年",
-      "url": "https://sspai.com/post/121840",
-      "why": "用真实数据回看一年，比空泛总结更能校准自己。"
+      "title": "OpenAudible has been discontinued",
+      "url": "https://openaudible.org/",
+      "why": "提醒你依赖的闭源小工具随时会死，备份与替代方案要早想"
     }
   ],
-  "closing": "今天优先看 River-1-Base 和那篇 250 亿美元特征向量的 PDF，其余按兴趣取舍。",
-  "date": "2027-01-01",
-  "generated_at": "2027-01-01T11:04:57+08:00",
+  "closing": "今天值得花时间的是：看懂乱序执行、看清LLM今年的真实变化，以及想一想自己有多少工作还捏在别人手里。",
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T10:51:39+08:00",
   "weather": {
     "city": "嘉定区",
     "region": "上海市, 中国",
     "desc": "阴",
-    "tmax": 3,
+    "tmax": 6,
     "tmin": -3,
-    "rain": 24
+    "rain": 0
   },
   "image": {
-    "title": "新年小憩",
-    "copyright": "在树上休息的狮子，塞伦盖蒂国家公园，坦桑尼亚 (© Photoservice/Getty Images Plus)",
-    "url": "https://www.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+    "title": "群峰挺立，湖光映照",
+    "copyright": "倒映在谢泽里湖群中的勃朗峰山群，夏慕尼，上萨瓦省，法国 (© Roberto Moiola/Getty Images)",
+    "url": "https://www.bing.com/th?id=OHR.BlancMassif_ZH-CN6091760978_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
     "page": "https://www.bing.com"
   }
 }

@@ -2,54 +2,6 @@
   {
     "hot": [
       {
-        "title": "亚马逊透露 AI 驱动的字处理和电子表格应用挑战微软",
-        "url": "https://www.solidot.org/story?sid=86038",
-        "why": "Solidot · 中文科技新闻，今天 B站 热榜抓不到时的替代"
-      },
-      {
-        "title": "由于 AI slop 大量涌入 Valve 取消明年 2 月的 Steam 新品节",
-        "url": "https://www.solidot.org/story?sid=86037",
-        "why": "Solidot · 中文科技新闻，今天 B站 热榜抓不到时的替代"
-      },
-      {
-        "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-        "url": "https://cirg.org/statements/1/",
-        "why": "Hacker News 675 分 · cirg.org"
-      },
-      {
-        "title": "Bob's Company",
-        "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
-        "why": "Hacker News 56 分 · lucumr.pocoo.org"
-      }
-    ],
-    "growth": [
-      {
-        "title": "社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧",
-        "url": "https://sspai.com/post/119862",
-        "why": "少数派：具体可操作的效率/生活议题"
-      }
-    ],
-    "closing": "今天只看一条的话：亚马逊透露 AI 驱动的字处理和电子表格应用挑战微软",
-    "date": "2026-12-01",
-    "generated_at": "2026-12-01T19:07:52+08:00",
-    "weather": {
-      "city": "嘉定区",
-      "region": "上海市, 中国",
-      "desc": "多云",
-      "tmax": 22,
-      "tmin": 10,
-      "rain": 0
-    },
-    "image": {
-      "title": "帝企鹅的家园",
-      "copyright": "帝企鹅，毛德皇后地，南极洲 (© Stefan Christmann/Nature Picture Library)",
-      "url": "https://www.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "page": "https://www.bing.com"
-    }
-  },
-  {
-    "hot": [
-      {
         "title": "深度拆解DeepSeek开源Deepinfer！国模配国卡！华为昇腾商业闭环跑通了！",
         "url": "https://b23.tv/BV1ZM1zzuErW",
         "why": "喵工智能KONG · 34 万播放，命中你在意的技术/知识方向"
@@ -1451,6 +1403,54 @@
       "title": "新年小憩",
       "copyright": "在树上休息的狮子，塞伦盖蒂国家公园，坦桑尼亚 (© Photoservice/Getty Images Plus)",
       "url": "https://www.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "page": "https://www.bing.com"
+    }
+  },
+  {
+    "hot": [
+      {
+        "title": "TRELLIS.3：微软开源的三维生成模型",
+        "url": "https://microsoft.github.io/TRELLIS.3/",
+        "why": "三维生成又进一步，做3D或游戏资产的人该看看"
+      },
+      {
+        "title": "Show HN: OoOpsie – 乱序执行流水线模拟器与交互式探索器",
+        "url": "https://ooopsie.dev/",
+        "why": "把CPU乱序执行变成能点着玩的图，学体系结构最直观"
+      },
+      {
+        "title": "2026 in LLMs: The year of tools in a loop",
+        "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+        "why": "Simon Willison年度复盘，讲清今年LLM真正变在哪"
+      }
+    ],
+    "growth": [
+      {
+        "title": "2026 年可能是程序员停止手写代码的第一年",
+        "url": "https://www.solidot.org/story?sid=86317",
+        "why": "可对照自己的日常：你还在手写多少，监控多少"
+      },
+      {
+        "title": "OpenAudible has been discontinued",
+        "url": "https://openaudible.org/",
+        "why": "提醒你依赖的闭源小工具随时会死，备份与替代方案要早想"
+      }
+    ],
+    "closing": "今天值得花时间的是：看懂乱序执行、看清LLM今年的真实变化，以及想一想自己有多少工作还捏在别人手里。",
+    "date": "2027-01-02",
+    "generated_at": "2027-01-02T10:51:39+08:00",
+    "weather": {
+      "city": "嘉定区",
+      "region": "上海市, 中国",
+      "desc": "阴",
+      "tmax": 6,
+      "tmin": -3,
+      "rain": 0
+    },
+    "image": {
+      "title": "群峰挺立，湖光映照",
+      "copyright": "倒映在谢泽里湖群中的勃朗峰山群，夏慕尼，上萨瓦省，法国 (© Roberto Moiola/Getty Images)",
+      "url": "https://www.bing.com/th?id=OHR.BlancMassif_ZH-CN6091760978_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "page": "https://www.bing.com"
     }
   }
